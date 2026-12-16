@@ -1,5 +1,11 @@
 # FitSepet – değişiklikler
 
+## v8.27
+**Haftalık analiz** (`js/weekly-insights.js`)
+- "Son 7 günün" grafiği yeniden ana sayfada (bugün yediklerin altında), "Daha fazla" bölümünden çıkarıldı.
+- Grafiğin altında "Haftalık analiz": kayıtlı gün sayısı, kayıtlı günlerde ortalama protein ve hedefe oranı, günlük açık ve açığı kapatacak tarif önerisi (tıklanınca tarif açılır), en iyi gün, son 3 günün eğilimi, kayıtsız günler, ortalama kalori. 4 dilde.
+- Grafikteki "Ø" rozeti artık "7 gün ort." diye etiketli (kayıtsız günleri 0 sayar); hedef etiketi grafiğin içinden rozete taşındı, hedef çizgisi çubukların arkasında.
+
 ## v8.26
 **Dil (TR/DE/EN/FR)**
 - Tarifler: "Kochen / Trinken / Rezept erstellen" butonları, mutfak, içecek ve sıralama filtreleri artık seçili dilde (`js/layout-refresh.js`).

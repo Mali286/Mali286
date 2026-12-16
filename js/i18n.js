@@ -35,7 +35,7 @@ fr:{demo:"Brême · Aldi Nord & Lidl · ✓ prix vérifié · ≈ prix indicatif
 };
 for(const k in T3)Object.assign(T[k],T3[k]);
 /* v8.26 – sadeleştirilmiş ana sayfa: "Daha fazla" bölümü */
-Object.assign(T.tr,{homeMore:"Daha fazla",homeMoreSub:"Haftalık plan, yakındaki marketler, son 7 gün ve mutfak araçları"});
-Object.assign(T.de,{homeMore:"Mehr",homeMoreSub:"Wochenplan, Märkte in der Nähe, letzte 7 Tage und Küchen-Tools"});
-Object.assign(T.en,{homeMore:"More",homeMoreSub:"Weekly plan, nearby stores, last 7 days and kitchen tools"});
-Object.assign(T.fr,{homeMore:"Plus",homeMoreSub:"Plan de la semaine, magasins proches, 7 derniers jours et outils de cuisine"});
+Object.assign(T.tr,{homeMore:"Daha fazla",homeMoreSub:"Haftalık plan, yakındaki marketler ve mutfak araçları"});
+Object.assign(T.de,{homeMore:"Mehr",homeMoreSub:"Wochenplan, Märkte in der Nähe und Küchen-Tools"});
+Object.assign(T.en,{homeMore:"More",homeMoreSub:"Weekly plan, nearby stores and kitchen tools"});
+Object.assign(T.fr,{homeMore:"Plus",homeMoreSub:"Plan de la semaine, magasins proches et outils de cuisine"});

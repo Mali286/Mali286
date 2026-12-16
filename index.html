@@ -22,14 +22,14 @@
 <title>FitSepet — İyi ye. Güçlü kal.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=8.26">
-<link rel="stylesheet" href="css/editorial.css?v=8.26">
-<link rel="stylesheet" href="css/today-picks.css?v=8.26">
-<link rel="stylesheet" href="css/ready-meals.css?v=8.26">
-<link rel="stylesheet" href="css/traditional-recipes.css?v=8.26">
-<link rel="stylesheet" href="css/basket-optimizer.css?v=8.26">
-<link rel="stylesheet" href="css/shared-list.css?v=8.26">
-<link rel="stylesheet" href="css/quick-log.css?v=8.26">
+<link rel="stylesheet" href="css/style.css?v=8.27">
+<link rel="stylesheet" href="css/editorial.css?v=8.27">
+<link rel="stylesheet" href="css/today-picks.css?v=8.27">
+<link rel="stylesheet" href="css/ready-meals.css?v=8.27">
+<link rel="stylesheet" href="css/traditional-recipes.css?v=8.27">
+<link rel="stylesheet" href="css/basket-optimizer.css?v=8.27">
+<link rel="stylesheet" href="css/shared-list.css?v=8.27">
+<link rel="stylesheet" href="css/quick-log.css?v=8.27">
 
 <!-- PWA: telefonda "Ana ekrana ekle" ile gerçek uygulama gibi açılır -->
 <link rel="manifest" href="manifest.json">
@@ -70,14 +70,14 @@
     <div class="hscroll" id="homeRecipes"></div>
     <h3 data-t="todayEaten"></h3>
     <div class="card" id="todayLog"></div>
+    <h3 data-t="progressTitle"></h3>
+    <div class="card" id="progress"></div>
     <details class="home-more" id="homeMore">
-      <summary><span><b data-t="homeMore">Daha fazla</b><small data-t="homeMoreSub">Haftalık plan, yakındaki marketler, son 7 gün ve mutfak araçları</small></span><span class="hm-chev" aria-hidden="true">›</span></summary>
+      <summary><span><b data-t="homeMore">Daha fazla</b><small data-t="homeMoreSub">Haftalık plan, yakındaki marketler ve mutfak araçları</small></span><span class="hm-chev" aria-hidden="true">›</span></summary>
       <button class="plancard" id="planBtn"><span class="pc-ic">🗓️</span><span class="pc-t"><b data-t="planCardTitle"></b><small data-t="planCardSub"></small></span><span class="pc-go">›</span></button>
       <!-- v7: Konuma göre en yakın marketler (js/nearby.js) -->
       <h3 data-t="nearTitle"></h3>
       <div class="card" id="nearby"></div>
-      <h3 data-t="progressTitle"></h3>
-      <div class="card" id="progress"></div>
       <h3 data-t="dealsTitle"></h3>
       <div class="card" id="deals"></div>
       <h3 data-t="dealRecipes" id="dealRecipesH"></h3>
@@ -140,37 +140,38 @@
 <div class="toast" id="toast"></div>
 
 <!-- ===== JavaScript (sıra önemli!) ===== -->
-<script src="js/i18n.js?v=8.26"></script>
-<script src="js/data.js?v=8.26"></script>
-<script src="js/world.js?v=8.26"></script>
-<script src="js/nutrition.js?v=8.26"></script>
-<script src="js/world-translations.js?v=8.26"></script>
-<script src="js/product-photos.js?v=8.26"></script>
-<script src="js/photos.js?v=8.26"></script>
-<script src="js/cooking-state.js?v=8.26"></script>
-<script src="js/app.js?v=8.26"></script>
-<script src="js/features.js?v=8.26"></script>
-<script src="js/nearby.js?v=8.26"></script>
-<script src="js/scanner.js?v=8.26"></script>
-<script src="js/quality.js?v=8.26"></script>
-<script src="js/current-offers.js?v=8.26"></script>
-<script src="js/community.js?v=8.26"></script>
-<script src="js/lifestyle.js?v=8.26"></script>
-<script src="js/weekly-photos.js?v=8.26"></script>
-<script src="js/layout-refresh.js?v=8.26"></script>
-<script src="js/home-curation.js?v=8.26"></script>
-<script src="js/family.js?v=8.26"></script>
-<script src="js/personal-kitchen.js?v=8.26"></script>
-<script src="js/recipe-create.js?v=8.26"></script>
-<script src="js/cooking-flow.js?v=8.26"></script>
-<script src="js/kitchen-store.js?v=8.26"></script>
-<script src="js/kitchen-platform.js?v=8.26"></script>
-<script src="js/traditional-recipes.js?v=8.26"></script>
-<script src="js/basket-optimizer.js?v=8.26"></script>
-<script src="js/shared-list.js?v=8.26"></script>
-<script src="js/quick-log.js?v=8.26"></script>
-<script src="js/today-picks.js?v=8.26"></script>
-<script src="js/main.js?v=8.26"></script>
+<script src="js/i18n.js?v=8.27"></script>
+<script src="js/data.js?v=8.27"></script>
+<script src="js/world.js?v=8.27"></script>
+<script src="js/nutrition.js?v=8.27"></script>
+<script src="js/world-translations.js?v=8.27"></script>
+<script src="js/product-photos.js?v=8.27"></script>
+<script src="js/photos.js?v=8.27"></script>
+<script src="js/cooking-state.js?v=8.27"></script>
+<script src="js/app.js?v=8.27"></script>
+<script src="js/features.js?v=8.27"></script>
+<script src="js/nearby.js?v=8.27"></script>
+<script src="js/scanner.js?v=8.27"></script>
+<script src="js/quality.js?v=8.27"></script>
+<script src="js/current-offers.js?v=8.27"></script>
+<script src="js/community.js?v=8.27"></script>
+<script src="js/lifestyle.js?v=8.27"></script>
+<script src="js/weekly-photos.js?v=8.27"></script>
+<script src="js/layout-refresh.js?v=8.27"></script>
+<script src="js/home-curation.js?v=8.27"></script>
+<script src="js/family.js?v=8.27"></script>
+<script src="js/personal-kitchen.js?v=8.27"></script>
+<script src="js/recipe-create.js?v=8.27"></script>
+<script src="js/cooking-flow.js?v=8.27"></script>
+<script src="js/kitchen-store.js?v=8.27"></script>
+<script src="js/kitchen-platform.js?v=8.27"></script>
+<script src="js/traditional-recipes.js?v=8.27"></script>
+<script src="js/basket-optimizer.js?v=8.27"></script>
+<script src="js/shared-list.js?v=8.27"></script>
+<script src="js/quick-log.js?v=8.27"></script>
+<script src="js/today-picks.js?v=8.27"></script>
+<script src="js/weekly-insights.js?v=8.27"></script>
+<script src="js/main.js?v=8.27"></script>
 <script>(function(){var d=document.getElementById("homeMore");if(!d)return;try{if(localStorage.getItem("fs-home-more")==="1")d.open=true}catch(e){}d.addEventListener("toggle",function(){try{localStorage.setItem("fs-home-more",d.open?"1":"0")}catch(e){}})})();</script>
 </body>
 </html>
