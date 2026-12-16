@@ -25,7 +25,7 @@ jobs:
         with:
           node-version: 22
       - name: Fetch this week's offers
-        run: node scripts/fetch-offers.mjs
+        run: node --max-http-header-size=81920 scripts/fetch-offers.mjs
       - name: Commit the new offers
         run: |
           if git diff --quiet -- data/offers.json; then
