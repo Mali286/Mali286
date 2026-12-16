@@ -3,7 +3,7 @@
  "mode": "weekly_auto",
  "automatic": true,
  "provider": "ALDI Nord · PENNY – öffentliche Angebotsseiten (wöchentlich automatisch); Lidl – Prospekt-Link",
- "checkedAt": "2026-12-16T20:36:35.780Z",
+ "checkedAt": "2026-12-16T22:15:03.391Z",
  "week": {
   "from": "2026-12-14",
   "to": "2026-12-19"
@@ -21,8 +21,9 @@
   },
   {
    "market": "lidl",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
   },
   {
    "market": "netto",
@@ -31,18 +32,7 @@
    "error": "not supported: the site blocks automated requests"
   }
  ],
- "leaflets": [
-  {
-   "market": "lidl",
-   "chain": "Lidl",
-   "title": "Aktionsprospekt",
-   "validFrom": "2026-12-14",
-   "validTo": "2026-12-19",
-   "url": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-9921bf/ar/0",
-   "thumbnail": null,
-   "summary": []
-  }
- ],
+ "leaflets": [],
  "offers": [
   {
    "market": "aldi",
