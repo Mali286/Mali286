@@ -65,20 +65,25 @@
       </div>
     </div>
     <button class="scan-card" onclick="openQuickLog()"><span class="scan-icon">+</span><span><b data-t="quickHomeTitle">Öğün ekle</b><small data-t="quickHomeSub">Fotoğraf, barkod, kayıtlı yemek veya elle giriş.</small></span></button>
-    <button class="plancard" id="planBtn"><span class="pc-ic">🗓️</span><span class="pc-t"><b data-t="planCardTitle"></b><small data-t="planCardSub"></small></span><span class="pc-go">›</span></button>
-    <!-- v7: Konuma göre en yakın marketler (js/nearby.js) -->
-    <h3 data-t="nearTitle"></h3>
-    <div class="card" id="nearby"></div>
-    <h3 data-t="progressTitle"></h3>
-    <div class="card" id="progress"></div>
-    <h3 data-t="dealsTitle"></h3>
-    <div class="card" id="deals"></div>
-    <h3 data-t="dealRecipes" id="dealRecipesH"></h3>
-    <div class="hscroll" id="dealRecipes"></div>
+    <!-- v8.26: Ana sayfa sadeleştirildi. Önce bugünün önerileri ve öğün kaydı;
+         plan, marketler, ilerleme ve araçlar "Daha fazla" bölümünde (kapalı başlar). -->
     <h3 data-t="forYou"></h3>
     <div class="hscroll" id="homeRecipes"></div>
     <h3 data-t="todayEaten"></h3>
     <div class="card" id="todayLog"></div>
+    <details class="home-more" id="homeMore">
+      <summary><span><b data-t="homeMore">Daha fazla</b><small data-t="homeMoreSub">Haftalık plan, yakındaki marketler, son 7 gün ve mutfak araçları</small></span><span class="hm-chev" aria-hidden="true">›</span></summary>
+      <button class="plancard" id="planBtn"><span class="pc-ic">🗓️</span><span class="pc-t"><b data-t="planCardTitle"></b><small data-t="planCardSub"></small></span><span class="pc-go">›</span></button>
+      <!-- v7: Konuma göre en yakın marketler (js/nearby.js) -->
+      <h3 data-t="nearTitle"></h3>
+      <div class="card" id="nearby"></div>
+      <h3 data-t="progressTitle"></h3>
+      <div class="card" id="progress"></div>
+      <h3 data-t="dealsTitle"></h3>
+      <div class="card" id="deals"></div>
+      <h3 data-t="dealRecipes" id="dealRecipesH"></h3>
+      <div class="hscroll" id="dealRecipes"></div>
+    </details>
   </section>
 
   <!-- EKRAN 2 – Tarifler (js/app.js → renderRecipes) -->
@@ -169,5 +174,6 @@
 <script src="js/quick-log.js?v=8.25"></script>
 <script src="js/today-picks.js?v=8.25"></script>
 <script src="js/main.js?v=8.25"></script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6a9c18cadce3151',t:'MTc5NzM4Mjg3OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6a9c18cadce3151',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6a9c18cadce3151',t:'MTc5NzM4Mjg3OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6a9c18cadce3151',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script>(function(){var d=document.getElementById("homeMore");if(!d)return;try{if(localStorage.getItem("fs-home-more")==="1")d.open=true}catch(e){}d.addEventListener("toggle",function(){try{localStorage.setItem("fs-home-more",d.open?"1":"0")}catch(e){}})})();</script>
+</body>
 </html>

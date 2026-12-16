@@ -34,3 +34,8 @@ tr:{demo:"Bremen · Aldi Nord & Lidl · ✓ kontrol edilmiş fiyat · ≈ tahmin
 fr:{demo:"Brême · Aldi Nord & Lidl · ✓ prix vérifié · ≈ prix indicatif · nutrition : USDA",nutriSource:"Nutrition : base de données USDA (SR28)",priceLegend:"✓ prix vérifié · ≈ prix indicatif",verified:"vérifié",estimate:"prix indicatif",about:"ℹ️ Sources & mentions légales",aboutTitle:"Sources & mentions légales",aboutNutri:"<b>Nutrition</b> : USDA National Nutrient Database for Standard Reference, Release 28 (domaine public). Quark : étiquette Milbona.",aboutPrices:"<b>Prix</b> : ✓ = vérifié en ligne (source liée au produit). ≈ = prix indicatif, pas encore vérifié – les vrais prix hebdomadaires viendront des prospectus.",aboutImg:"<b>Images</b> : illustrations : Microsoft Fluent Emoji (MIT). Photos de plats : Unsplash (licence Unsplash).",imprint:"<b>Mentions légales / confidentialité</b> : ajoute ton nom, ton adresse et ton e-mail avant publication. L'app stocke tes données uniquement dans ton navigateur.",dealRecipes:"Recettes promo de la semaine"}
 };
 for(const k in T3)Object.assign(T[k],T3[k]);
+/* v8.26 – sadeleştirilmiş ana sayfa: "Daha fazla" bölümü */
+Object.assign(T.tr,{homeMore:"Daha fazla",homeMoreSub:"Haftalık plan, yakındaki marketler, son 7 gün ve mutfak araçları"});
+Object.assign(T.de,{homeMore:"Mehr",homeMoreSub:"Wochenplan, Märkte in der Nähe, letzte 7 Tage und Küchen-Tools"});
+Object.assign(T.en,{homeMore:"More",homeMoreSub:"Weekly plan, nearby stores, last 7 days and kitchen tools"});
+Object.assign(T.fr,{homeMore:"Plus",homeMoreSub:"Plan de la semaine, magasins proches, 7 derniers jours et outils de cuisine"});
