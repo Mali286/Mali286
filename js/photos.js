@@ -1,0 +1,270 @@
+/* Real photographs, locally hosted; traceable source and licence for every recipe. */
+const MEAL_PHOTOS={
+  "r1": {
+    "path": "img/meals/r1.jpg",
+    "file": "Chicken And Broccoli @ Bamboo Asian Cuisine.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_And_Broccoli_@_Bamboo_Asian_Cuisine.jpg",
+    "artist": "Discover Lehigh Valley, PA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Chicken_And_Broccoli_%40_Bamboo_Asian_Cuisine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "r2": {
+    "path": "img/meals/r2.jpg",
+    "source": "https://unsplash.com/photos/LzrMzmVWhJw",
+    "artist": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "r3": {
+    "path": "img/meals/r3.jpg",
+    "file": "Pasta with tomato sauce, capers and tuna (50540741211).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pasta_with_tomato_sauce,_capers_and_tuna_(50540741211).jpg",
+    "artist": "Julien Seguinot from Lille, France",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Pasta_with_tomato_sauce%2C_capers_and_tuna_%2850540741211%29.jpg/960px-Pasta_with_tomato_sauce%2C_capers_and_tuna_%2850540741211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "r4": {
+    "path": "img/meals/r4.jpg",
+    "source": "https://unsplash.com/photos/omP-kDbTc8w",
+    "artist": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "r5": {
+    "path": "img/meals/r5.jpg",
+    "source": "https://unsplash.com/photos/Spp1G283dow",
+    "artist": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "r6": {
+    "path": "img/meals/r6.jpg",
+    "source": "https://unsplash.com/photos/422N7Nwq5XY",
+    "artist": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "r7": {
+    "path": "img/meals/r7.jpg",
+    "file": "Mercimek çorbası in Ankara, Turkey.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercimek_%C3%A7orbas%C4%B1_in_Ankara,_Turkey.jpg",
+    "artist": "E4024",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Mercimek_%C3%A7orbas%C4%B1_in_Ankara%2C_Turkey.jpg/960px-Mercimek_%C3%A7orbas%C4%B1_in_Ankara%2C_Turkey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "r8": {
+    "path": "img/meals/r8.jpg",
+    "source": "https://unsplash.com/photos/bpPTlXWTOvg",
+    "artist": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "r9": {
+    "path": "img/meals/r9.jpg",
+    "source": "https://unsplash.com/photos/kcA-c3f_3FE",
+    "artist": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "r10": {
+    "path": "img/meals/r10.jpg",
+    "source": "https://unsplash.com/photos/AqlcqCzF3aQ",
+    "artist": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "r11": {
+    "path": "img/meals/r11.jpg",
+    "file": "Izmir mercimek köftesi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Izmir_mercimek_k%C3%B6ftesi.jpg",
+    "artist": "Samizambak",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Izmir_mercimek_k%C3%B6ftesi.jpg/960px-Izmir_mercimek_k%C3%B6ftesi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "r12": {
+    "path": "img/meals/r12.jpg",
+    "file": "Muhallebici.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Muhallebici.jpg",
+    "artist": "E4024",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Muhallebici.jpg/960px-Muhallebici.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "r13": {
+    "path": "img/meals/r13.jpg",
+    "source": "https://unsplash.com/photos/yhc4pSbl01A",
+    "artist": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "r14": {
+    "path": "img/meals/r14.jpg",
+    "source": "https://unsplash.com/photos/FOZbF67e-DE",
+    "artist": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "r15": {
+    "path": "img/meals/r15.jpg",
+    "file": "Stuffed squash 2025 JORDAN (2).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Stuffed_squash_2025_JORDAN_(2).jpg",
+    "artist": "Justwiki",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Stuffed_squash_2025_JORDAN_%282%29.jpg/960px-Stuffed_squash_2025_JORDAN_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "r16": {
+    "path": "img/meals/r16.jpg",
+    "source": "https://unsplash.com/photos/YMkX5NjURhk",
+    "artist": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "r17": {
+    "path": "img/meals/r17.jpg",
+    "file": "Kadınbudu köfte.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kad%C4%B1nbudu_k%C3%B6fte.jpg",
+    "artist": "E4024",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kad%C4%B1nbudu_k%C3%B6fte.jpg/960px-Kad%C4%B1nbudu_k%C3%B6fte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "r18": {
+    "path": "img/meals/r18.jpg",
+    "source": "https://unsplash.com/photos/fdlZBWIP0aM",
+    "artist": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "r19": {
+    "path": "img/meals/r19.jpg",
+    "file": "Chicken Marsala With Risotto.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_Marsala_With_Risotto.jpg",
+    "artist": "IReallyLikeYorhshirePuddding",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Chicken_Marsala_With_Risotto.jpg/960px-Chicken_Marsala_With_Risotto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "r20": {
+    "path": "img/meals/r20.jpg",
+    "source": "https://unsplash.com/photos/IA0iyiBPfDM",
+    "artist": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "r21": {
+    "path": "img/meals/r21.jpg",
+    "file": "Nohut yahni.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nohut_yahni.jpg",
+    "artist": "E4024",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Nohut_yahni.jpg/960px-Nohut_yahni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "r22": {
+    "path": "img/meals/r22.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Keema_Mattar.jpg",
+    "artist": "Rupak76",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "relatedServing": true
+  },
+  "r23": {
+    "path": "img/meals/r23.jpg",
+    "file": "Çökertme kebabı (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%87%C3%B6kertme_kebab%C4%B1_(cropped).jpg",
+    "artist": "Jwslubbock",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/%C3%87%C3%B6kertme_kebab%C4%B1_%28cropped%29.jpg/960px-%C3%87%C3%B6kertme_kebab%C4%B1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "w1": {
+    "path": "img/meals/w1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg",
+    "artist": "Calliopejen1",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "w2": {
+    "path": "img/meals/w2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chana_masala.jpg",
+    "artist": "Simon Law (sfllaw) from Montréal, QC, Canada",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "w3": {
+    "path": "img/meals/w3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mujaddara.jpg",
+    "artist": "Bazel",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "w4": {
+    "path": "img/meals/w4.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Hyderabadi_Dum_Biryani%22.jpg",
+    "artist": "Mahi Tatavarty",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "w5": {
+    "path": "img/meals/w5.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gulyas080.jpg",
+    "artist": "Lily15",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "w6": {
+    "path": "img/meals/w6.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fasolada.JPG",
+    "artist": "Miansari66",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "w7": {
+    "path": "img/meals/w7.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_fajita_platter,_Lone_Star_Texas_Grill,_Windsor,_Ontario,_2025-06-14_03.jpg",
+    "artist": "Crisco 1492",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "w8": {
+    "path": "img/meals/w8.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dal_Tadka_01_(36779549481).jpg",
+    "artist": "Bharat Mirchandani from Mumbai, India",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "w9": {
+    "path": "img/meals/w9.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Keema_Mattar.jpg",
+    "artist": "Rupak76",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "w10": {
+    "path": "img/meals/w10.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ratatouille_home_cooked.jpg",
+    "artist": "Jack145945",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "w11": {
+    "path": "img/meals/w11.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Picadillo_and_rice.jpg",
+    "artist": "Cary Bass",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "w12": {
+    "path": "img/meals/w12.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Egyptian_food_Koshary.jpg",
+    "artist": "Dina Said",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+};
+for(const r of RECIPES)r.wiki="local:"+MEAL_PHOTOS[r.id].path;

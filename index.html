@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<!--
+  =====================================================================
+  FitSepet – Protein tarifleri + market indirimleri + yemek paylaşımı
+  ---------------------------------------------------------------------
+  DOSYALAR
+    index.html        → bu dosya: sadece ekranların iskeleti (HTML)
+    css/style.css     → bütün tasarım
+    js/i18n.js        → çeviriler (EN / DE / TR / FR)
+    js/data.js        → marketler, malzemeler, fiyatlar, tarifler (DEMO)
+    js/app.js         → ana mantık + 5 ekran
+    js/features.js    → v5 özellikleri (haftalık plan, pişirme modu …)
+    js/main.js        → başlangıç
+    CHANGELOG.md      → hangi sürümde ne değişti, kod nerede
+  Script'lerin SIRASI önemli: i18n → data → app → features → main
+  =====================================================================
+-->
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FitSepet — İyi ye. Güçlü kal.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="js/vendor/leaflet/leaflet.css?v=8.25">
+<link rel="stylesheet" href="css/style.css?v=8.25">
+<link rel="stylesheet" href="css/editorial.css?v=8.25">
+<link rel="stylesheet" href="css/today-picks.css?v=8.25">
+<link rel="stylesheet" href="css/ready-meals.css?v=8.25">
+<link rel="stylesheet" href="css/traditional-recipes.css?v=8.25">
+<link rel="stylesheet" href="css/basket-optimizer.css?v=8.25">
+<link rel="stylesheet" href="css/shared-list.css?v=8.25">
+<link rel="stylesheet" href="css/quick-log.css?v=8.25">
+
+<!-- PWA: telefonda "Ana ekrana ekle" ile gerçek uygulama gibi açılır -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#285545">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="icon" href="img/icon-192.png">
+</head>
+<body>
+
+<!-- ===== Uygulama kabı: üst bar + 5 ekran (section) ===== -->
+<div class="app">
+  <!-- Üst bar: logo, dil seçici (#langSel, js/app.js → applyLang), profil butonu -->
+  <header class="top">
+    <div class="brand">Fit<span>Sepet</span></div>
+    <div class="row" style="gap:8px">
+      <div class="langsel" id="langSel"></div>
+      <button class="iconbtn" id="profileBtn" aria-label="Profile">👤</button>
+    </div>
+  </header>
+  <p class="demo" data-t="demo"></p>
+
+  <!-- EKRAN 1 – Ana sayfa (js/app.js → renderHome). Plan kartı + ilerleme v5'te eklendi. -->
+  <section class="view on" id="v-home">
+    <div class="welcome"><span class="eyebrow" data-t="welcomeEyebrow">HER GÜN BİRAZ DAHA İYİ</span><h1 data-t="welcomeTitle">İyi ye.<br><em>Güçlü kal.</em></h1><p data-t="welcomeIntro">Mutfağından dünyaya. Hedefine ve bütçene uygun gerçek yemekler.</p><button class="btn pri" data-t="welcomeButton" onclick="go('recipes')">Bugün ne pişirsem? <span>↗</span></button><div class="cover-photo"><img src="img/meals/hero.jpg" alt="Taze sebzelerle hazırlanmış renkli bir öğün"><span data-t="welcomeCaption">Lezzetten vazgeçmeden.</span></div></div>
+    <div class="section-kicker" data-t="dailyKicker">SENİN GÜNÜN <span>01 / GÜNLÜK HEDEF</span></div>
+    <div class="hero">
+      <div class="ring" id="ring"></div>
+      <div class="info">
+        <div style="font-size:12px;opacity:.7;font-weight:700;text-transform:uppercase;letter-spacing:.6px" data-t="todayProtein"></div>
+        <b id="heroLeft"></b>
+        <p id="heroSub"></p>
+      </div>
+    </div>
+    <button class="scan-card" onclick="openQuickLog()"><span class="scan-icon">+</span><span><b data-t="quickHomeTitle">Öğün ekle</b><small data-t="quickHomeSub">Fotoğraf, barkod, kayıtlı yemek veya elle giriş.</small></span></button>
+    <button class="plancard" id="planBtn"><span class="pc-ic">🗓️</span><span class="pc-t"><b data-t="planCardTitle"></b><small data-t="planCardSub"></small></span><span class="pc-go">›</span></button>
+    <!-- v7: Konuma göre en yakın marketler (js/nearby.js) -->
+    <h3 data-t="nearTitle"></h3>
+    <div class="card" id="nearby"></div>
+    <h3 data-t="progressTitle"></h3>
+    <div class="card" id="progress"></div>
+    <h3 data-t="dealsTitle"></h3>
+    <div class="card" id="deals"></div>
+    <h3 data-t="dealRecipes" id="dealRecipesH"></h3>
+    <div class="hscroll" id="dealRecipes"></div>
+    <h3 data-t="forYou"></h3>
+    <div class="hscroll" id="homeRecipes"></div>
+    <h3 data-t="todayEaten"></h3>
+    <div class="card" id="todayLog"></div>
+  </section>
+
+  <!-- EKRAN 2 – Tarifler (js/app.js → renderRecipes) -->
+  <section class="view" id="v-recipes">
+    <h2 data-t="recipes"></h2>
+    <p class="library-intro" data-t="libraryIntro">Tanıdık lezzetler, yeni keşifler. Her tarifte malzemeye dayalı besin hesabı.</p><label class="search-box">⌕ <input id="recipeSearch" type="search" placeholder="Yemek veya mutfak ara…" aria-label="Tarif ara"></label>
+    <div class="chips" id="recFilter"></div>
+    <div class="chips" id="recSort" style="margin:10px 0 14px"></div>
+    <div class="rgrid" id="recipeList"></div>
+  </section>
+
+  <!-- EKRAN 3 – Alışveriş listesi (js/app.js → renderList) -->
+  <section class="view" id="v-list">
+    <h2 data-t="shoppingList"></h2>
+    <div id="listBody"></div>
+  </section>
+
+  <!-- EKRAN 4 – Broşürler (js/app.js → renderOffers) -->
+  <section class="view" id="v-offers">
+    <h2 data-t="weeklyBrochures"></h2>
+    <div class="chips" id="mkTabs" style="margin-bottom:12px"></div>
+    <label class="search-box product-search"><span aria-hidden="true">⌕</span><input id="productSearch" type="search" aria-label="Ürün ara" placeholder="Ürün ara…"></label>
+    <div class="chips product-groups" id="productGroups"></div>
+    <div class="card current-offers" id="currentOffers"></div>
+    <h3 id="estimateCatalogLabel"></h3><p class="notice" id="estimateCatalogNote"></p>
+    <div id="offerBody"></div>
+  </section>
+
+  <!-- EKRAN 5 – Feed (js/app.js → renderFeed) -->
+  <section class="view" id="v-feed">
+    <div class="row between"><h2 data-t="feed"></h2>
+      <div class="row" style="gap:8px">
+        <button class="btn ghost small" id="friendsBtn"></button>
+        <button class="btn pri small" id="newPostBtn"></button>
+      </div>
+    </div>
+    <button class="scan-card feed-scan" onclick="openScanner()"><span class="scan-icon">⌗</span><span><b data-t="scanHomeTitle">Tabağında ne var?</b><small data-t="scanHomeSub">Yemeğini analiz et; sonucunu fotoğrafıyla paylaş.</small></span><span>↗</span></button>
+    <div id="feedBody"></div>
+  </section>
+  <footer class="cred"><span data-t="photoCredit"></span> · <a href="PHOTO-CREDITS.md" target="_blank" rel="noopener">Fotoğraf kaynakları ve lisanslar</a></footer>
+</div>
+
+<!-- Alt menü: data-v = hangi ekran açılacak (js/app.js → go) -->
+<nav class="tabs" id="tabs">
+  <button data-v="home" class="on"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span data-t="home"></span></button>
+  <button data-v="recipes"><svg viewBox="0 0 24 24"><path d="M4 3h12a3 3 0 0 1 3 3v15H7a3 3 0 0 1-3-3z"/><path d="M8 7h7M8 11h7M8 15h4"/></svg><span data-t="recipes"></span></button>
+  <button data-v="list"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><span data-t="list"></span><span class="badge" id="listBadge" hidden></span></button>
+  <button data-v="offers"><svg viewBox="0 0 24 24"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span data-t="offers"></span></button>
+  <button data-v="feed"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="3"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg><span data-t="feed"></span></button>
+</nav>
+
+<!-- Alttan açılan panel (tarif detayı, profil, plan…) ve kısa bildirim -->
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="FitSepet" aria-hidden="true"><div class="grab"></div><div class="body" id="sheetBody"></div></div>
+<div class="toast" id="toast"></div>
+
+<!-- ===== JavaScript (sıra önemli!) ===== -->
+<script src="js/i18n.js?v=8.25"></script>
+<script src="js/data.js?v=8.25"></script>
+<script src="js/world.js?v=8.25"></script>
+<script src="js/nutrition.js?v=8.25"></script>
+<script src="js/world-translations.js?v=8.25"></script>
+<script src="js/product-photos.js?v=8.25"></script>
+<script src="js/photos.js?v=8.25"></script>
+<script src="js/cooking-state.js?v=8.25"></script>
+<script src="js/app.js?v=8.25"></script>
+<script src="js/features.js?v=8.25"></script>
+<script src="js/vendor/leaflet/leaflet.js?v=8.25"></script>
+<script src="js/nearby.js?v=8.25"></script>
+<script src="js/scanner.js?v=8.25"></script>
+<script src="js/quality.js?v=8.25"></script>
+<script src="js/current-offers.js?v=8.25"></script>
+<script src="js/vendor/supabase/supabase.js?v=8.25"></script>
+<script src="js/community.js?v=8.25"></script>
+<script src="js/lifestyle.js?v=8.25"></script>
+<script src="js/weekly-photos.js?v=8.25"></script>
+<script src="js/layout-refresh.js?v=8.25"></script>
+<script src="js/home-curation.js?v=8.25"></script>
+<script src="js/family.js?v=8.25"></script>
+<script src="js/personal-kitchen.js?v=8.25"></script>
+<script src="js/recipe-create.js?v=8.25"></script>
+<script src="js/cooking-flow.js?v=8.25"></script>
+<script src="js/kitchen-store.js?v=8.25"></script>
+<script src="js/kitchen-platform.js?v=8.25"></script>
+<script src="js/traditional-recipes.js?v=8.25"></script>
+<script src="js/basket-optimizer.js?v=8.25"></script>
+<script src="js/shared-list.js?v=8.25"></script>
+<script src="js/quick-log.js?v=8.25"></script>
+<script src="js/today-picks.js?v=8.25"></script>
+<script src="js/main.js?v=8.25"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6a9c18cadce3151',t:'MTc5NzM4Mjg3OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6a9c18cadce3151',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

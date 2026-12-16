@@ -1,0 +1,250 @@
+/* =====================================================================
+   FitSepet – style.css
+   Uygulamanın bütün görünümü burada. Bölümler:
+     1. Renkler ve temel ayarlar (:root değişkenleri)
+     2. Genel parçalar (kart, buton, chip, market etiketi)
+     3. Ana sayfa
+     4. Tarif kartları
+     5. Alttan açılan panel – tarif detayı, profil, plan…
+     6. Alışveriş listesi
+     7. Broşürler
+     8. Feed / paylaşım
+     9. Alt menü + bildirim
+    10. Dil seçici, fotoğraflar (v2)
+    11. v5 özellikleri: haftalık plan, pişirme modu
+   İpucu: Bir rengi değiştirmek için sadece :root içindeki --değişkeni değiştir.
+   ===================================================================== */
+/* ---------- 1. Renkler: --acc = ana yeşil, --acc2 = neon yeşil, --m-* = market renkleri ---------- */
+:root{
+  --bg:#f4f6f1; --card:#fff; --ink:#15201a; --mute:#66706a; --line:#e3e7e0;
+  --acc:#1f9d55; --acc2:#c6f432; --accSoft:#e6f6ec; --warn:#e8590c; --sale:#d6336c;
+  --m-lidl:#0050aa; --m-aldi:#1c3f94; --m-aldis:#00a0dc; --m-rewe:#cc071e; --m-edeka:#1a5aa6; --m-kaufland:#e10915; --m-netto:#d8b200; --m-penny:#cd1414; --m-norma:#d4002a;
+  --r:16px;
+}
+/* ---------- Temel ayarlar ---------- */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+input,select,textarea{font:inherit;color:inherit}
+.app{max-width:480px;margin:0 auto;min-height:100%;padding-bottom:calc(84px + env(safe-area-inset-bottom));padding-top:env(safe-area-inset-top);position:relative}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:18px 18px 8px}
+.brand{font-weight:800;font-size:22px;letter-spacing:-.5px}
+.brand span{background:var(--acc2);padding:0 6px;border-radius:6px}
+.iconbtn{width:40px;height:40px;border-radius:12px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-size:18px}
+.demo{margin:0 18px 6px;font-size:11.5px;color:var(--mute)}
+section.view{display:none;padding:6px 18px 18px;animation:fade .2s}
+section.view.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1}}
+h2{font-size:20px;font-weight:800;letter-spacing:-.3px;margin:10px 0 12px}
+h3{font-size:15px;font-weight:700;margin:18px 0 10px}
+/* ---------- 2. Genel parçalar ---------- */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.muted{color:var(--mute);font-size:13px}
+.row{display:flex;align-items:center;gap:10px}
+.between{justify-content:space-between}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{white-space:nowrap;padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:13px;font-weight:600}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.mk{display:inline-block;font-size:11px;font-weight:800;color:#fff;padding:2px 7px;border-radius:6px;letter-spacing:.2px}
+.mk.lidl{background:var(--m-lidl)}.mk.aldi{background:var(--m-aldi)}.mk.aldis{background:var(--m-aldis)}.mk.rewe{background:var(--m-rewe)}.mk.edeka{background:var(--m-edeka)}.mk.kaufland{background:var(--m-kaufland)}.mk.netto{background:var(--m-netto);color:#222}.mk.penny{background:var(--m-penny)}.mk.norma{background:var(--m-norma)}
+.sale{background:var(--sale);color:#fff;font-size:10.5px;font-weight:800;padding:2px 6px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:12px 16px;border-radius:12px;font-weight:700;font-size:14px}
+.btn.pri{background:var(--ink);color:#fff}
+.btn.acc{background:var(--acc);color:#fff}
+.btn.ghost{background:var(--card);border:1px solid var(--line)}
+.btn.full{width:100%}
+/* ---------- 3. Ana sayfa: protein halkası (.ring), fırsat listesi (.deal) ---------- */
+.hero{background:var(--ink);color:#fff;border-radius:22px;padding:18px;display:flex;gap:18px;align-items:center}
+.ring{width:110px;height:110px;flex:none;position:relative}
+.ring svg{transform:rotate(-90deg)}
+.ring .val{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-weight:800;font-size:22px;line-height:1.1}
+.ring .val small{display:block;font-size:11px;font-weight:600;opacity:.7}
+.hero .info p{font-size:13px;opacity:.75;margin-top:4px}
+.hero .info b{font-size:18px}
+.deal{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.deal:last-child{border-bottom:none}
+.deal .em{width:42px;height:42px;border-radius:12px;background:var(--accSoft);display:grid;place-items:center;font-size:22px;flex:none}
+.deal .t{flex:1;min-width:0}
+.deal .t b{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.deal .pe{text-align:right;font-size:12px;color:var(--mute)}
+.deal .pe b{display:block;color:var(--acc);font-size:15px}
+/* ---------- 4. Tarif kartları (.rcard) ve yatay kaydırma (.hscroll/.mini) ---------- */
+.rgrid{display:grid;gap:12px}
+.rcard{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:10px;text-align:left;width:100%}
+.thumb{width:84px;height:84px;border-radius:12px;display:grid;place-items:center;font-size:38px;flex:none}
+.rcard .t{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:space-between}
+.rcard .t b{font-size:15px;line-height:1.25}
+.stats{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.stat{font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:8px;background:#f0f2ee}
+.stat.p{background:var(--acc2);color:#1a2a00}
+.hscroll{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:0 18px 4px}
+.hscroll::-webkit-scrollbar{display:none}
+.mini{flex:none;width:150px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:8px;text-align:left}
+.mini .thumb{width:100%;height:86px}
+.mini b{display:block;font-size:13px;margin:8px 2px 4px;line-height:1.25;height:33px;overflow:hidden}
+/* ---------- 5. Alttan açılan panel (.sheet) – tarif detayı, makrolar, malzemeler ---------- */
+.scrim{position:fixed;inset:0;background:rgba(10,20,14,.45);display:none;z-index:40}
+.scrim.on{display:block}
+.sheet{position:fixed;left:50%;bottom:0;transform:translate(-50%,100%);width:100%;max-width:480px;max-height:90vh;overflow-y:auto;background:var(--bg);border-radius:24px 24px 0 0;z-index:50;transition:transform .25s ease;padding:0 0 calc(20px + env(safe-area-inset-bottom))}
+.sheet.on{transform:translate(-50%,0)}
+.sheet .grab{width:40px;height:5px;border-radius:9px;background:#cfd5cc;margin:10px auto}
+.sheet .body{padding:4px 18px 10px}
+.sheet .bigthumb{height:150px;border-radius:18px;display:grid;place-items:center;font-size:72px;margin-bottom:12px}
+.macro{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}
+.macro div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center}
+.macro b{display:block;font-size:17px}
+.macro span{font-size:11px;color:var(--mute)}
+.macro .p{background:var(--acc2);border-color:var(--acc2)}
+.ing{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.ing:last-child{border-bottom:none}
+.ing .n{flex:1}
+.ing .n small{display:block;color:var(--mute);font-size:12px}
+.ing .pr{text-align:right;font-size:13px;font-weight:700}
+ol.steps{padding-left:20px;font-size:14px;line-height:1.55}
+ol.steps li{margin-bottom:6px}
+.portions{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px}
+.portions button{width:34px;height:34px;border-radius:9px;background:#f0f2ee;font-weight:800;font-size:18px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+/* ---------- 6. Alışveriş listesi: mod seçici (.seg), toplam kutusu, market grupları ---------- */
+.seg{display:grid;grid-template-columns:1fr 1fr;background:#e7ebe4;border-radius:12px;padding:4px;gap:4px;margin-bottom:12px}
+.seg button{padding:10px;border-radius:9px;font-weight:700;font-size:13px;color:var(--mute)}
+.seg button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.total{background:var(--ink);color:#fff;border-radius:18px;padding:16px;display:flex;justify-content:space-between;align-items:center}
+.total b{font-size:26px}
+.total small{opacity:.7;font-size:12px;display:block}
+.group{margin-top:12px}
+.group .gh{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.li{display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:6px;font-size:14px}
+.li.done .n{text-decoration:line-through;color:var(--mute)}
+.cb{width:22px;height:22px;border-radius:7px;border:2px solid #b9c2b5;flex:none;display:grid;place-items:center;font-size:13px;color:#fff}
+.li.done .cb{background:var(--acc);border-color:var(--acc)}
+.li .n{flex:1}
+.li .n small{display:block;color:var(--mute);font-size:12px}
+.bar{height:10px;background:#e7ebe4;border-radius:9px;overflow:hidden;flex:1}
+.bar i{display:block;height:100%;background:var(--acc);border-radius:9px}
+.cmp{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:13px}
+.cmp .mkw{width:58px}
+.cmp b{width:62px;text-align:right}
+.inlist{display:flex;align-items:center;gap:10px;padding:8px 0;font-size:14px;border-bottom:1px solid var(--line)}
+.inlist:last-child{border-bottom:none}
+.empty{text-align:center;padding:40px 10px;color:var(--mute)}
+.empty div{font-size:46px;margin-bottom:8px}
+/* ---------- 7. Broşürler: ürün kartları (.oc) ---------- */
+.offer{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.oc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;position:relative}
+.oc .em{font-size:34px;height:56px;display:grid;place-items:center;background:#f4f6f1;border-radius:10px;margin-bottom:8px}
+.oc b{font-size:13px;display:block;line-height:1.25;min-height:32px}
+.oc .price{font-size:19px;font-weight:800;margin-top:6px}
+.oc .old{font-size:12px;color:var(--mute);text-decoration:line-through;margin-left:4px;font-weight:600}
+.oc .unit{font-size:11px;color:var(--mute)}
+.oc .sale{position:absolute;top:8px;right:8px}
+.oc .pp{font-size:11px;font-weight:700;color:var(--acc);margin-top:3px}
+.mhead{border-radius:16px;padding:14px;color:#fff;margin-bottom:12px}
+.mhead b{font-size:18px}
+.mhead p{font-size:12px;opacity:.85}
+/* ---------- 8. Feed: gönderiler (.post), arkadaş listesi, formlar ---------- */
+.post{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:14px}
+.post .ph{padding:12px;display:flex;align-items:center;gap:10px}
+.av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;font-size:14px;flex:none}
+.post .img{aspect-ratio:1/1;display:grid;place-items:center;font-size:96px;background-size:cover;background-position:center}
+.post .pb{padding:12px}
+.post .pb p{font-size:14px;margin-top:6px;line-height:1.45}
+.likebtn{font-size:14px;font-weight:700;display:inline-flex;gap:6px;align-items:center}
+.likebtn.on{color:var(--sale)}
+.friend{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.friend:last-child{border-bottom:none}
+.friend .n{flex:1;font-weight:600}
+.small{padding:7px 12px;font-size:12.5px;border-radius:10px}
+.field{display:block;margin-bottom:12px}
+.field span{display:block;font-size:12.5px;font-weight:700;color:var(--mute);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card)}
+.upload{display:grid;place-items:center;aspect-ratio:4/3;border:2px dashed #c6cec2;border-radius:16px;background:var(--card);color:var(--mute);font-weight:600;font-size:14px;cursor:pointer;background-size:cover;background-position:center;margin-bottom:12px}
+/* ---------- 9. Alt menü (nav.tabs) ve kısa bildirim (.toast) ---------- */
+nav.tabs{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:100%;max-width:480px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:6px 6px calc(8px + env(safe-area-inset-bottom));z-index:30}
+nav.tabs button{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:700;color:var(--mute);padding:6px 0;position:relative}
+nav.tabs button .ic{font-size:21px;filter:grayscale(1);opacity:.6}
+nav.tabs button.on{color:var(--ink)}
+nav.tabs button.on .ic{filter:none;opacity:1}
+.badge{position:absolute;top:2px;right:calc(50% - 22px);background:var(--sale);color:#fff;font-size:10px;font-weight:800;border-radius:9px;padding:1px 5px}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:11px 16px;border-radius:12px;font-size:13.5px;font-weight:600;opacity:0;transition:.25s;z-index:60;pointer-events:none;max-width:90%}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ---------- 10. Dil seçici ve fotoğraflar (v2) ---------- */
+.langsel{display:flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:3px}
+.langsel button{padding:6px 8px;border-radius:9px;font-size:12px;font-weight:800;color:var(--mute)}
+.langsel button.on{background:var(--ink);color:#fff}
+.photo{background-size:cover;background-position:center}
+.photo.has{font-size:0!important}
+.credit{font-size:10.5px;color:var(--mute);margin:-6px 0 10px}
+.credit a{color:var(--mute)}
+.oc .em.photo.has{height:90px}
+.deal .em.photo.has,.ing .ph{background-size:cover}
+.ing .ph{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-size:22px;flex:none;background:#f4f6f1;background-size:cover;background-position:center}
+footer.cred{font-size:11px;color:var(--mute);text-align:center;padding:10px 18px 0}
+footer.cred a{color:var(--mute)}
+
+/* ---------- 11. v5: haftalık plan kartı (.plancard), plan listesi, pişirme modu (.cook, .tmr) ---------- */
+.plancard{display:flex;align-items:center;gap:12px;width:100%;margin-top:12px;padding:14px;border-radius:18px;background:linear-gradient(135deg,#c6f432,#9be15d);color:#15201a;text-align:left}
+.plancard .pc-ic{font-size:30px}.plancard .pc-t{flex:1}.plancard b{display:block;font-size:16px}.plancard small{font-size:12.5px;opacity:.8}.plancard .pc-go{font-size:28px;font-weight:800}
+.stat.sale2{background:#fde2ea;color:#b4235a}
+.planday{padding:10px 0;border-bottom:1px solid var(--line)}.planday:last-child{border-bottom:none}
+.planday>b{display:block;font-size:12.5px;color:var(--mute);margin-bottom:4px;text-transform:uppercase;letter-spacing:.4px}
+.planitem{display:flex;align-items:center;gap:8px;width:100%;padding:5px 0;text-align:left;font-size:14px}.planitem .pn{flex:1}
+.field input[type=range]{accent-color:var(--acc);border:none;background:none}
+.cook{padding-top:6px}.cookbar{height:6px;background:#e3e7e0;border-radius:9px;margin:12px 0 18px;overflow:hidden}.cookbar i{display:block;height:100%;background:var(--acc)}
+.cookstep{font-size:22px;line-height:1.4;font-weight:600;min-height:120px}
+.timerbox{background:var(--ink);color:#fff;border-radius:18px;padding:16px;margin-top:14px;text-align:center}
+.tmr{font-size:44px;font-weight:800;font-variant-numeric:tabular-nums;margin-bottom:10px}.tmr.done{color:var(--acc2);animation:pulse .6s infinite alternate}
+@keyframes pulse{to{opacity:.4}}
+
+/* ---------- 12. v6: görseller, fiyat işaretleri, daha profesyonel görünüm ---------- */
+/* Yazı tipi ve genel his */
+body{background:linear-gradient(180deg,#eef3ea 0,#f6f8f4 260px)}
+.card,.rcard,.mini,.oc,.post,.li{box-shadow:0 1px 2px rgba(21,32,26,.04),0 4px 14px rgba(21,32,26,.05);border-color:#e8ece5}
+h2{font-size:24px;letter-spacing:-.6px}
+h3{font-size:16px;letter-spacing:-.2px}
+.brand{font-size:24px}
+/* 3D yiyecek görselleri */
+.ico{width:56px;height:56px;object-fit:contain;filter:drop-shadow(0 4px 6px rgba(0,0,0,.12))}
+.ico.sm{width:28px;height:28px;flex:none;filter:none}
+.ico.lg{width:64px;height:64px}
+.ico.xl{width:112px;height:112px}
+.thumb{background:radial-gradient(circle at 30% 25%,#ffffffcc,transparent 60%) !important}
+.rcard .thumb{background-color:#f2f5ef !important}
+.mini .thumb{height:110px;background-color:#f2f5ef !important}
+.mini .thumb .ico{width:72px;height:72px}
+.sheet .bigthumb{height:200px;background:radial-gradient(circle at 50% 40%,#fff,#e9f0e4) !important}
+.post .img{background:radial-gradient(circle at 50% 40%,#fff,#e9f0e4) !important}
+.post .img.photo.has,.bigthumb.photo.has,.thumb.photo.has{background-color:#ddd !important}
+.photo.has>img{display:none}
+.deal .em{background:#f2f5ef}
+.deal .em .ico{width:34px;height:34px;filter:none}
+.ing .ph{background:#f2f5ef}
+.ing .ph .ico{width:30px;height:30px;filter:none}
+.oc .em{height:84px;background:radial-gradient(circle at 50% 40%,#fff,#eef2ea)}
+/* Fiyat işaretleri */
+.vf{color:var(--acc);font-weight:800}
+.est{color:#9aa39c;font-weight:800}
+.vfb,.estb{display:inline-block;margin-top:5px;font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:6px}
+.vfb{background:var(--accSoft);color:var(--acc);text-decoration:none}
+.estb{background:#f0f2ee;color:#7b847e}
+.srcnote{font-size:11.5px;color:var(--mute);margin:10px 2px 0}
+.about p{font-size:13.5px;line-height:1.5;margin:8px 0}
+/* Alt menü: SVG ikonlar */
+nav.tabs svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+nav.tabs button{color:#8a938c}
+nav.tabs button.on{color:var(--acc)}
+nav.tabs button.on::before{content:"";position:absolute;top:-6px;width:28px;height:3px;border-radius:3px;background:var(--acc)}
+.hero{background:linear-gradient(135deg,#15201a,#1f3a28)}
+.plancard{box-shadow:0 6px 18px rgba(120,190,40,.25)}
+
+/* ---------- 13. v7: Yakındaki marketler ---------- */
+.nearrow{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.nearrow .nn{flex:1;min-width:0}.nearrow .nn b{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.nearrow .nn small{color:var(--mute);font-size:12px}
+.nearrow .nd{font-weight:800;font-size:13px}
+.toggle{display:flex;gap:8px;align-items:center;font-size:13.5px;font-weight:600;margin-top:12px}
+.toggle input{width:18px;height:18px;accent-color:var(--acc)}
+.nearerr{font-size:12.5px;color:var(--warn);margin-top:8px}
+.route{font-size:11.5px;font-weight:700;color:var(--acc);text-decoration:none;white-space:nowrap}
