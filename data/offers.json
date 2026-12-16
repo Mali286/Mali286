@@ -3,7 +3,7 @@
  "mode": "weekly_auto",
  "automatic": true,
  "provider": "ALDI Nord · PENNY – öffentliche Angebotsseiten (wöchentlich automatisch); Lidl – Prospekt-Link",
- "checkedAt": "2026-12-16T22:17:19.750Z",
+ "checkedAt": "2026-12-16T22:23:50.311Z",
  "week": {
   "from": "2026-12-14",
   "to": "2026-12-19"
@@ -21,9 +21,8 @@
   },
   {
    "market": "lidl",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed (UND_ERR_HEADERS_OVERFLOW) – https://www.lidl.de/c/online-prospekte/s10005610"
+   "ok": true,
+   "count": 1
   },
   {
    "market": "netto",
@@ -32,7 +31,25 @@
    "error": "not supported: the site blocks automated requests"
   }
  ],
- "leaflets": [],
+ "leaflets": [
+  {
+   "market": "lidl",
+   "chain": "Lidl",
+   "title": "Aktionsprospekt",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "url": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-9921bf/ar/0",
+   "thumbnail": "https://imgproxy.leaflets.schwarz/Ef1LfyHuOZpkPy2AeDz0nCTRSkdQapL618KxoEHCadg/rs:fit:400:400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjdhY2YtNzE4ZC03NzlmLThkN2MtOTVjZWNmMDg5NmE5L3BhZ2UtMDFfN2Q5ZGE5NWMyMDliZGZkNmQ1YjQzZWUwODczZDUwZTMucG5n.jpg",
+   "summary": [
+    "Prospektseite mit Rabatten auf Coca-Cola, Milka Pralinés, Lavazza Kaffee und Barilla Pasta sowie einem Hinweis auf die Silvercrest Monsieur Cuisine Compact",
+    "Werbeseite für Lidl Plus mit Rabatten auf Ritter Sport, Langnese Cremissimo Eis, haltbare Schlagsahne und Zott Sahnejoghurt",
+    "Haribo XXL, Barilla Pesto, Patros Hirtenkäse, Wagner Piccolinis und Red Bull Energy Drink",
+    "Übersicht von Haushalts- und Drogerieartikeln wie Fit Spülmittel, Coral Waschmittel, Vernel Weichspüler sowie Lebensmitteln wie Kinder Cards und Pom-Bär",
+    "XXL-Angebote für Lay's Doritos, Ferrero Pralinen, Nutella, Babybel, Somat Spültabs und Whiskas Katzenfutter",
+    "Rabattierte Lebensmittel und Spirituosen, darunter Campari, Johnnie Walker Black Ruby, Wodka Gorbatschow, Barilla Pastasauce und Whiskas Trockenfutter"
+   ]
+  }
+ ],
  "offers": [
   {
    "market": "aldi",
