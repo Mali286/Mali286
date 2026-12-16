@@ -13,8 +13,11 @@ const social={client:null,user:null,profile:null,ready:false,error:false,loading
 const sc=()=>SOCIAL_COPY[S.lang]||SOCIAL_COPY.tr;
 const socialCheck=r=>{if(r.error)throw r.error;return r.data};
 function socialReset(){social.posts=[];social.follows=[];social.followers=[];social.likes.clear();social.saves.clear();social.urls.forEach(URL.revokeObjectURL);social.urls=[];social.last=0;++social.request}
+/* Supabase is only needed when the community backend is configured: load it on demand. */
+function loadSupabase(){return new Promise((ok,fail)=>{const el=document.createElement('script');el.src='js/vendor/supabase/supabase.js?v=8.26';el.onload=ok;el.onerror=()=>fail(new Error('supabase load failed'));document.head.appendChild(el)})}
 async function socialInit(){
  try{const r=await fetch('/api/community-config',{cache:'no-store'}),config=await r.json();if(!config.configured){social.ready=true;return}
+ if(!window.supabase)await loadSupabase();
  social.client=window.supabase.createClient(config.url,config.publishableKey,{auth:{storageKey:'fitsepet-community-auth',autoRefreshToken:true,persistSession:true,detectSessionInUrl:true}});
  social.client.auth.onAuthStateChange((_event,session)=>{social.user=session?.user||null;social.profile=null;socialReset();queueMicrotask(async()=>{if(typeof loadPersonalAccount==='function')await loadPersonalAccount();if(S.view==='feed')socialLoad()})});
  const {data,error}=await social.client.auth.getSession();if(error)throw error;social.user=data.session?.user||null;social.ready=true;if(typeof loadPersonalAccount==='function')await loadPersonalAccount();if(S.view==='feed')socialLoad();
