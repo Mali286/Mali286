@@ -18,12 +18,11 @@ const MEAL_PHOTOS={
   },
   "r3": {
     "path": "img/meals/r3.jpg",
-    "file": "Pasta with tomato sauce, capers and tuna (50540741211).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Pasta_with_tomato_sauce,_capers_and_tuna_(50540741211).jpg",
-    "artist": "Julien Seguinot from Lille, France",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Pasta_with_tomato_sauce%2C_capers_and_tuna_%2850540741211%29.jpg/960px-Pasta_with_tomato_sauce%2C_capers_and_tuna_%2850540741211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "file": "Spaghetti al tonno 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Spaghetti_al_tonno_1.jpg",
+    "artist": "10Rosso",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   "r4": {
     "path": "img/meals/r4.jpg",
@@ -167,8 +166,9 @@ const MEAL_PHOTOS={
   },
   "r22": {
     "path": "img/meals/r22.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Keema_Mattar.jpg",
-    "artist": "Rupak76 (cropped)",
+    "file": "Etli bezelye.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Etli_bezelye.jpg",
+    "artist": "E4024",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "relatedServing": true
@@ -265,6 +265,110 @@ const MEAL_PHOTOS={
     "artist": "Dina Said",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "n3": {
+    "path": "img/meals/n3.jpg",
+    "file": "Argentine red kidney bean stew with smoked sausage and white rice.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Argentine_red_kidney_bean_stew_with_smoked_sausage_and_white_rice.jpg",
+    "artist": "Horacio Cambeiro",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "n4": {
+    "path": "img/meals/n4.jpg",
+    "file": "Turkish tavuk shish.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Turkish_tavuk_shish.jpg",
+    "artist": "E4024",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "n5": {
+    "path": "img/meals/n5.jpg",
+    "file": "Ezogelin soup in Turkey.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ezogelin_soup_in_Turkey.jpg",
+    "artist": "E4024",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "n7": {
+    "path": "img/meals/n7.jpg",
+    "file": "Piyaz..JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Piyaz..JPG",
+    "artist": "Miansari66",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "n8": {
+    "path": "img/meals/n8.jpg",
+    "file": "Tavuk bulgur ve ayran.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tavuk_bulgur_ve_ayran.jpg",
+    "artist": "E4024",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "n9": {
+    "path": "img/meals/n9.jpg",
+    "file": "Zucchini Fritters - Lunch at Yanyali Fehmi Lokantasi (6421047753).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Zucchini_Fritters_-_Lunch_at_Yanyali_Fehmi_Lokantasi_(6421047753).jpg",
+    "artist": "William Neuheisel from DC, US",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "n10": {
+    "path": "img/meals/n10.jpg",
+    "file": "Liat Portal for Foodie Disorder - Scrambled eggs with spinach.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Scrambled_eggs_with_spinach.jpg",
+    "artist": "HaJunkiyada",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "n15": {
+    "path": "img/meals/n15.jpg",
+    "file": "Grilled wild salmon with vegtable quinoa, blistered broccolini, maple soy caramel, and citrus pea shoot salad.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grilled_wild_salmon_with_vegtable_quinoa,_blistered_broccolini,_maple_soy_caramel,_and_citrus_pea_shoot_salad.jpg",
+    "artist": "ppacificvancouver",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "n22": {
+    "path": "img/meals/n22.jpg",
+    "file": "Rice, carrots, peas, and chive, stir-fried - Massachusetts.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rice,_carrots,_peas,_and_chive,_stir-fried_-_Massachusetts.jpg",
+    "artist": "Daderot",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "n25": {
+    "path": "img/meals/n25.jpg",
+    "file": "Spinach omelette (3278835124).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Spinach_omelette_(3278835124).jpg",
+    "artist": "David Pursehouse from Kawasaki, Japan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "n27": {
+    "path": "img/meals/n27.jpg",
+    "file": "Baked potato with coronation chicken - Audit Room Café, Petworth House 2026-05-04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Baked_potato_with_coronation_chicken_-_Audit_Room_Caf%C3%A9,_Petworth_House_2026-05-04.jpg",
+    "artist": "Andy Li",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "n1": {
+    "path": "img/meals/n1.jpg",
+    "file": "Garlic chicken stir-fry with rice.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Garlic_chicken_stir-fry_with_rice.jpg",
+    "artist": "MILIDZANI (cropped)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "n16": {
+    "path": "img/meals/n16.jpg",
+    "file": "Tuna pasta salad.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tuna_pasta_salad.jpg",
+    "artist": "FotoosVanRobin from Netherlands",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
   }
 };
 for(const r of RECIPES)r.wiki="local:"+MEAL_PHOTOS[r.id].path;
