@@ -168,7 +168,7 @@ const MEAL_PHOTOS={
   "r22": {
     "path": "img/meals/r22.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Keema_Mattar.jpg",
-    "artist": "Rupak76",
+    "artist": "Rupak76 (cropped)",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "relatedServing": true
@@ -241,7 +241,7 @@ const MEAL_PHOTOS={
   "w9": {
     "path": "img/meals/w9.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Keema_Mattar.jpg",
-    "artist": "Rupak76",
+    "artist": "Rupak76 (cropped)",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },

@@ -1,5 +1,21 @@
 # FitSepet – değişiklikler
 
+## v8.29
+**30 yeni tarif** (`js/recipes-more.js`)
+- 12 Türk mutfağı (biberli tavuk sote, kıymalı ıspanak, etli kırmızı fasulye, tavuk şiş, ezogelin, çılbır, köfte & piyaz, tavuklu bulgur pilavı, fırında mücver, ıspanaklı yumurta, nohutlu kısır, terbiyeli tavuk çorbası) ve 18 dünya mutfağı tarifi. Tamamı 4 dilde, mevcut malzeme kataloğuyla hesaplanıyor.
+- Gerçek yemek fotoğrafı olmayan tarifler ana malzemenin fotoğrafını gösterir ve tarif ekranında "Malzeme fotoğrafı" diye belirtilir.
+
+**Resimler**
+- "Keema Mattar" fotoğrafındaki yazı kırpıldı (kıymalı bezelye tarifleri).
+
+## v8.28
+**Haftalık market teklifleri** (`scripts/fetch-offers.mjs`, `.github/workflows/weekly-offers.yml`, `js/weekly-offers.js`)
+- Her pazartesi 04:17 UTC'de GitHub Actions ALDI Nord ve PENNY'nin herkese açık teklif sayfalarını okur, gıda tekliflerini `data/offers.json` dosyasına yazar ve kaydeder. Elle çalıştırmak için: Actions → "Weekly offers" → "Run workflow".
+- Lidl'ın gıda fiyatları yalnızca broşür görsellerinde; uygulama güncel Lidl broşürünün bağlantısını ve tarihlerini gösterir.
+- Netto otomatik istekleri engelliyor; bu yüzden listede yok (uygulamada belirtiliyor).
+- Market sekmesinde teklifler market fotoğrafı, eski/yeni fiyat, indirim oranı, geçerlilik tarihleri ve market bağlantısıyla gösterilir; kategori, market ve arama filtreleri çalışır.
+- Service worker `data/` dosyalarını önce ağdan alır, çevrimdışıyken önbellekten gösterir.
+
 ## v8.27
 **Haftalık analiz** (`js/weekly-insights.js`)
 - "Son 7 günün" grafiği yeniden ana sayfada (bugün yediklerin altında), "Daha fazla" bölümünden çıkarıldı.
