@@ -84,9 +84,20 @@ const num = v => (v === null || v === undefined || v === '' ? null : Number(Stri
 const clean = s => String(s || '').replace(/\s+/g, ' ').replace(/\*+$/, '').trim();
 
 async function get(url, as = 'text') {
-  const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'de-DE,de;q=0.9' }, signal: AbortSignal.timeout(30000) });
-  if (!r.ok) throw new Error(`${r.status} ${url}`);
-  return as === 'json' ? r.json() : r.text();
+  let last;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept': as === 'json' ? 'application/json' : 'text/html,*/*', 'Accept-Language': 'de-DE,de;q=0.9' }, signal: AbortSignal.timeout(30000) });
+      if (!r.ok) throw new Error(`HTTP ${r.status} ${url}`);
+      return as === 'json' ? await r.json() : await r.text();
+    } catch (e) {
+      // keep the underlying network reason (DNS, reset, TLS …) so the job log says what happened
+      last = new Error(`${e.message}${e.cause ? ` (${e.cause.code || e.cause.message})` : ''} – ${url}`);
+      if (/HTTP 4\d\d/.test(e.message)) break;
+      await sleep(3000 * (attempt + 1));
+    }
+  }
+  throw last;
 }
 
 /* ---------- ALDI Nord ---------- */
