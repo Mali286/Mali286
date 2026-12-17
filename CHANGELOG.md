@@ -3,10 +3,11 @@
 ## v8.29
 **30 yeni tarif** (`js/recipes-more.js`)
 - 12 Türk mutfağı (biberli tavuk sote, kıymalı ıspanak, etli kırmızı fasulye, tavuk şiş, ezogelin, çılbır, köfte & piyaz, tavuklu bulgur pilavı, fırında mücver, ıspanaklı yumurta, nohutlu kısır, terbiyeli tavuk çorbası) ve 18 dünya mutfağı tarifi. Tamamı 4 dilde, mevcut malzeme kataloğuyla hesaplanıyor.
-- Gerçek yemek fotoğrafı olmayan tarifler ana malzemenin fotoğrafını gösterir ve tarif ekranında "Malzeme fotoğrafı" diye belirtilir.
+- Yeni tariflerin çoğunda Wikimedia Commons'tan gerçek yemek fotoğrafı var (yazar ve lisans `js/photos.js` içinde). Uygun fotoğraf bulunamayan birkaç tarif ana malzemenin fotoğrafını gösterir ve tarif ekranında "Malzeme fotoğrafı" diye belirtilir.
 
 **Resimler**
-- "Keema Mattar" fotoğrafındaki yazı kırpıldı (kıymalı bezelye tarifleri).
+- Ton balıklı makarna (r3): manzaranın öne çıktığı fotoğraf yerine yakın plan "Spaghetti al tonno".
+- Kıymalı bezelye (r22) artık kendi "Etli bezelye" fotoğrafını kullanıyor; keema matar (w9) fotoğrafındaki yazı kırpıldı.
 
 ## v8.28
 **Haftalık market teklifleri** (`scripts/fetch-offers.mjs`, `.github/workflows/weekly-offers.yml`, `js/weekly-offers.js`)

@@ -369,6 +369,102 @@ const MEAL_PHOTOS={
     "artist": "FotoosVanRobin from Netherlands",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "n2": {
+    "path": "img/meals/n2.jpg",
+    "file": "Ispanak dish.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ispanak_dish.jpg",
+    "artist": "E4024",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "n6": {
+    "path": "img/meals/n6.jpg",
+    "file": "Çılbır with duck-fat sautéed Ramps (14826584557).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%87%C4%B1lb%C4%B1r_with_duck-fat_saut%C3%A9ed_Ramps_(14826584557).jpg",
+    "artist": "Premshree Pillai from Brooklyn, NY, US",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "n11": {
+    "path": "img/meals/n11.jpg",
+    "file": "Kısır in Ankara.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C4%B1s%C4%B1r_in_Ankara.jpg",
+    "artist": "E4024",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "n13": {
+    "path": "img/meals/n13.jpg",
+    "file": "Burrito Bowl - La Casa Restaurant - Sarah Stierch - 2021-09-29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Burrito_Bowl_-_La_Casa_Restaurant_-_Sarah_Stierch_-_2021-09-29.jpg",
+    "artist": "Missvain",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "n14": {
+    "path": "img/meals/n14.jpg",
+    "file": "Spaghetti Bolognese.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Spaghetti_Bolognese.jpg",
+    "artist": "No machine-readable author provided. Chingon assumed (based on copyright claims).",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "n17": {
+    "path": "img/meals/n17.jpg",
+    "file": "Banana on pancake.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Banana_on_pancake.jpg",
+    "artist": "Brandon Martin-Anderson",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "n19": {
+    "path": "img/meals/n19.jpg",
+    "file": "Tofu Scramble in New Orleans.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tofu_Scramble_in_New_Orleans.jpg",
+    "artist": "Bart Everson",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "n23": {
+    "path": "img/meals/n23.jpg",
+    "file": "Roasted Chicken Penne Asiago (3374729757).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Roasted_Chicken_Penne_Asiago_(3374729757).jpg",
+    "artist": "Geoff Peters from Vancouver, BC, Canada",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "n24": {
+    "path": "img/meals/n24.jpg",
+    "file": "Broccoli beef (5457397534).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Broccoli_beef_(5457397534).jpg",
+    "artist": "jeffreyw",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "n28": {
+    "path": "img/meals/n28.jpg",
+    "file": "Souvlaki sandwich.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Souvlaki_sandwich.jpg",
+    "artist": "www.flickr.com/photos/avlxyz/",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "n29": {
+    "path": "img/meals/n29.jpg",
+    "file": "Shepherds pie - The Kew Greenhouse Cafe 2025-05-14.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shepherds_pie_-_The_Kew_Greenhouse_Cafe_2025-05-14.jpg",
+    "artist": "Andy Li",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "n30": {
+    "path": "img/meals/n30.jpg",
+    "file": "Huevos Rancheros (11494813583).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Huevos_Rancheros_(11494813583).jpg",
+    "artist": "Luca Nebuloni from Milan, Italy",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
   }
 };
 for(const r of RECIPES)r.wiki="local:"+MEAL_PHOTOS[r.id].path;
