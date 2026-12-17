@@ -465,6 +465,14 @@ const MEAL_PHOTOS={
     "artist": "Luca Nebuloni from Milan, Italy",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "n18": {
+    "path": "img/meals/n18.jpg",
+    "file": "Breakfast burrito (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Breakfast_burrito_(cropped).jpg",
+    "artist": "Cajsa Lilliehook from Portland",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
   }
 };
 for(const r of RECIPES)r.wiki="local:"+MEAL_PHOTOS[r.id].path;
