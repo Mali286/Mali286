@@ -140,3 +140,9 @@
 .install-hint b{display:block;font-size:15px;margin-bottom:2px}
 .install-hint p{margin:0;font-size:13px;line-height:1.4;color:#4a4a44}
 .install-hint button{flex:none;border:0;background:#285545;color:#fff;border-radius:10px;padding:8px 12px;font-weight:600}
+/* Backup & restore (js/backup.js) */
+.backup-box{margin-top:22px;padding-top:18px;border-top:1px solid #e4dfd3}
+.backup-box h3{margin:0 0 6px}
+.backup-last{font-weight:600;margin:8px 0}
+.backup-actions{display:flex;flex-wrap:wrap;gap:8px}
+.backup-load{cursor:pointer}

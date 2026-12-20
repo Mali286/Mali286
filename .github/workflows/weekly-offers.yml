@@ -5,7 +5,7 @@ name: Weekly offers
 
 on:
   schedule:
-    - cron: '17 4 * * 1'   # pazartesi 04:17 UTC (Almanya saatiyle 05:17)
+    - cron: '17 4 * * *'   # her gün 04:17 UTC (Almanya saatiyle 05:17); yalnızca değişiklik varsa kaydeder
   workflow_dispatch:
 
 permissions:
