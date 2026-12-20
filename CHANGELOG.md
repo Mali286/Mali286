@@ -1,5 +1,17 @@
 # FitSepet – değişiklikler
 
+## v8.30
+**Telefonlar arası senkronizasyon** (`js/sync.js`, `supabase/sync.sql`, `js/backend-config.js`)
+- Profil ekranında e-posta koduyla giriş; aynı e-postayla giriş yapılan tüm cihazlarda kayıtlar (öğünler, profil, liste, planlar, kendi tarifler, dolap…) aynı.
+- Her veri için en yeni değişiklik kazanır; yalnızca gerçekten değişen veriler gönderilir. Uygulama açılınca ve öne gelince eşitler; internet yoksa değişiklikler cihazda kalır, sonra gönderilir.
+- Kendi kayıtları olan bir cihazla ilk girişte hangi verilerin kullanılacağı sorulur; seçilmeyen taraf önce yedek dosyası olarak indirilir. Çıkış yapınca cihazdaki veriler silinmez.
+- Eski hesap eşitlemesi (yalnızca 4 veri, girişte cihaz verisini siliyordu) devre dışı. Ortak Feed sunucu tabloları kurulana kadar yerel kalır.
+- Kurulum: `supabase/README.md`.
+
+**Yedekleme** (`js/backup.js`): profil ekranından yedek indir / geri yükle.
+**iPhone**: ana ekran ikonu, iOS etiketleri ve tek seferlik "Ana Ekrana Ekle" ipucu (`js/install-hint.js`).
+**Teklifler** artık her gün kontrol ediliyor.
+
 ## v8.29
 **30 yeni tarif** (`js/recipes-more.js`)
 - 12 Türk mutfağı (biberli tavuk sote, kıymalı ıspanak, etli kırmızı fasulye, tavuk şiş, ezogelin, çılbır, köfte & piyaz, tavuklu bulgur pilavı, fırında mücver, ıspanaklı yumurta, nohutlu kısır, terbiyeli tavuk çorbası) ve 18 dünya mutfağı tarifi. Tamamı 4 dilde, mevcut malzeme kataloğuyla hesaplanıyor.

@@ -16,7 +16,7 @@ function socialReset(){social.posts=[];social.follows=[];social.followers=[];soc
 /* Supabase is only needed when the community backend is configured: load it on demand. */
 function loadSupabase(){return new Promise((ok,fail)=>{const el=document.createElement('script');el.src='js/vendor/supabase/supabase.js?v=8.29';el.onload=ok;el.onerror=()=>fail(new Error('supabase load failed'));document.head.appendChild(el)})}
 async function socialInit(){
- try{const r=await fetch('/api/community-config',{cache:'no-store'}),config=await r.json();if(!config.configured){social.ready=true;return}
+ try{const b=window.FITSEPET_BACKEND||{},config=b.url&&b.publishableKey?{configured:true,url:b.url,publishableKey:b.publishableKey}:{configured:false};if(!config.configured){social.ready=true;return}
  if(!window.supabase)await loadSupabase();
  social.client=window.supabase.createClient(config.url,config.publishableKey,{auth:{storageKey:'fitsepet-community-auth',autoRefreshToken:true,persistSession:true,detectSessionInUrl:true}});
  social.client.auth.onAuthStateChange((_event,session)=>{social.user=session?.user||null;social.profile=null;socialReset();queueMicrotask(async()=>{if(typeof loadPersonalAccount==='function')await loadPersonalAccount();if(S.view==='feed')socialLoad()})});
@@ -59,7 +59,7 @@ function socialLogin(){closeSheet();if(S.view!=='feed')go('feed');else renderFee
 function bindSocialAuth(){
  const form=$('#socialLogin');if(!form)return;
  form.email.oninput=()=>{socialAuth.email=form.email.value;socialAuth.sent=false;socialAuth.code='';socialAuth.message='';const verify=$('#socialVerify');if(verify)verify.remove()};
- form.onsubmit=async e=>{e.preventDefault();if(!social.client||socialAuth.busy)return;socialAuth.email=form.email.value.trim();socialAuth.busy=true;socialAuth.message='';refreshSocialAuth();try{const {error}=await social.client.auth.signInWithOtp({email:socialAuth.email,options:{emailRedirectTo:location.origin+'/'}});if(error)throw error;socialAuth.sent=true;socialAuth.message=SOCIAL_AUTH_COPY[S.lang].sent}catch{socialAuth.message=sc().error}finally{socialAuth.busy=false;refreshSocialAuth();if(socialAuth.sent)$('#socialCode')?.focus()}};
+ form.onsubmit=async e=>{e.preventDefault();if(!social.client||socialAuth.busy)return;socialAuth.email=form.email.value.trim();socialAuth.busy=true;socialAuth.message='';refreshSocialAuth();try{const {error}=await social.client.auth.signInWithOtp({email:socialAuth.email,options:{emailRedirectTo:location.origin+location.pathname}});if(error)throw error;socialAuth.sent=true;socialAuth.message=SOCIAL_AUTH_COPY[S.lang].sent}catch{socialAuth.message=sc().error}finally{socialAuth.busy=false;refreshSocialAuth();if(socialAuth.sent)$('#socialCode')?.focus()}};
  const verify=$('#socialVerify');if(!verify)return;verify.code.oninput=()=>{socialAuth.code=verify.code.value};
  verify.onsubmit=async e=>{e.preventDefault();if(!social.client||socialAuth.busy||!socialAuth.sent)return;socialAuth.code=verify.code.value.trim();socialAuth.busy=true;refreshSocialAuth();try{const {error}=await social.client.auth.verifyOtp({email:socialAuth.email,token:socialAuth.code,type:'email'});if(error)throw error;socialAuth.email='';socialAuth.code='';socialAuth.sent=false;socialAuth.message='';await socialLoad();if(social.user)openAccount()}catch{socialAuth.message=sc().error}finally{socialAuth.busy=false;refreshSocialAuth()}};
 }

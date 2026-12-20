@@ -146,3 +146,12 @@
 .backup-last{font-weight:600;margin:8px 0}
 .backup-actions{display:flex;flex-wrap:wrap;gap:8px}
 .backup-load{cursor:pointer}
+/* Cross-device sync (js/sync.js) */
+.sync-head h3{margin:0 0 4px}
+.sync-state{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:8px 0 4px}
+.sync-state p{margin:0;font-weight:600}
+.sync-state p.sync-fail{color:#a33;font-weight:500}
+.sync-choose h2{margin-top:0}
+#accountAuth{margin-bottom:18px;padding-bottom:16px;border-bottom:1px solid #e4dfd3}
+#accountAuth .social-auth{margin:0}
+.sync-email{margin:4px 0 8px;font-weight:600}
