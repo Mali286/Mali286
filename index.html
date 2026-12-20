@@ -34,7 +34,11 @@
 <!-- PWA: telefonda "Ana ekrana ekle" ile gerçek uygulama gibi açılır -->
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#285545">
-<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="FitSepet">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="icon" href="img/icon-192.png">
 </head>
 <body>
@@ -174,6 +178,7 @@
 <script src="js/weekly-insights.js?v=8.29"></script>
 <script src="js/weekly-offers.js?v=8.29"></script>
 <script src="js/main.js?v=8.29"></script>
+<script src="js/install-hint.js?v=8.29"></script>
 <script>(function(){var d=document.getElementById("homeMore");if(!d)return;try{if(localStorage.getItem("fs-home-more")==="1")d.open=true}catch(e){}d.addEventListener("toggle",function(){try{localStorage.setItem("fs-home-more",d.open?"1":"0")}catch(e){}})})();</script>
 </body>
 </html>
