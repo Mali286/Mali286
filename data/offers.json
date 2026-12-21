@@ -3,16 +3,16 @@
  "mode": "weekly_auto",
  "automatic": true,
  "provider": "ALDI Nord · PENNY – öffentliche Angebotsseiten (wöchentlich automatisch); Lidl – Prospekt-Link",
- "checkedAt": "2026-12-20T16:58:32.070Z",
+ "checkedAt": "2026-12-21T11:58:49.522Z",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-19"
+  "from": "2026-12-21",
+  "to": "2026-12-26"
  },
  "sources": [
   {
    "market": "aldi",
    "ok": true,
-   "count": 63
+   "count": 70
   },
   {
    "market": "penny",
@@ -117,6 +117,23 @@
    "image": "https://s7g10.scene7.com/is/image/aldinord/9545_52_2026_baerenmarkefrischmilch_01_on?wid=400&hei=400&fit=constrain",
    "url": "https://www.aldi-nord.de/angebote.html",
    "photoKey": "milk",
+   "group": "dairy"
+  },
+  {
+   "market": "aldi",
+   "chain": "ALDI Nord",
+   "title": "Granatapfel",
+   "unit": "Stück",
+   "price": 0.99,
+   "regularPrice": null,
+   "deposit": null,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-26",
+   "priceType": "regular",
+   "scope": "public_listing",
+   "image": "https://s7g10.scene7.com/is/image/aldinord/6130_19_2026_granatapfel_0037_on_181126_125115?wid=400&hei=400&fit=constrain",
+   "url": "https://www.aldi-nord.de/angebote.html",
+   "photoKey": "cottage",
    "group": "dairy"
   },
   {
@@ -1635,6 +1652,40 @@
   {
    "market": "aldi",
    "chain": "ALDI Nord",
+   "title": "Mini-Gurken",
+   "unit": "3er-Schale",
+   "price": 1.29,
+   "regularPrice": 1.59,
+   "deposit": null,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-26",
+   "priceType": "regular",
+   "scope": "public_listing",
+   "image": "https://s7g10.scene7.com/is/image/aldinord/1009612_17_2026_minigurke_539629866_on_300326_183513?wid=400&hei=400&fit=constrain",
+   "url": "https://www.aldi-nord.de/angebote.html",
+   "photoKey": "broccoli",
+   "group": "produce"
+  },
+  {
+   "market": "aldi",
+   "chain": "ALDI Nord",
+   "title": "Mango",
+   "unit": "Stück",
+   "price": 1.29,
+   "regularPrice": null,
+   "deposit": null,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-26",
+   "priceType": "regular",
+   "scope": "public_listing",
+   "image": "https://s7g10.scene7.com/is/image/aldinord/6286_dam_2026_mango_on_301126_154413?wid=400&hei=400&fit=constrain",
+   "url": "https://www.aldi-nord.de/angebote.html",
+   "photoKey": "banana",
+   "group": "produce"
+  },
+  {
+   "market": "aldi",
+   "chain": "ALDI Nord",
    "title": "Suppengemüse",
    "unit": "800-g-Schale · 1 kg = 1,61 €",
    "price": 1.29,
@@ -1771,6 +1822,23 @@
   {
    "market": "aldi",
    "chain": "ALDI Nord",
+   "title": "Zwiebeln gelb",
+   "unit": "2-kg-Netz · 1 kg = 0,8 €",
+   "price": 1.59,
+   "regularPrice": 1.99,
+   "deposit": null,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-26",
+   "priceType": "regular",
+   "scope": "public_listing",
+   "image": "https://s7g10.scene7.com/is/image/aldinord/1017034_sweet_onion_01_on_161226_140729?wid=400&hei=400&fit=constrain",
+   "url": "https://www.aldi-nord.de/angebote.html",
+   "photoKey": "onion",
+   "group": "produce"
+  },
+  {
+   "market": "aldi",
+   "chain": "ALDI Nord",
    "title": "IGLO Apfelrotkohl",
    "unit": "750-g-Packung · 1 kg = 2,39 €",
    "price": 1.79,
@@ -1817,6 +1885,23 @@
    "image": "https://s7g10.scene7.com/is/image/aldinord/1018476_6257_14_2026_cherryrispentomaten_on_011226_131300?wid=400&hei=400&fit=constrain",
    "url": "https://www.aldi-nord.de/angebote.html",
    "photoKey": "tomatoes",
+   "group": "produce"
+  },
+  {
+   "market": "aldi",
+   "chain": "ALDI Nord",
+   "title": "Kiwis rot",
+   "unit": "3er-Schale",
+   "price": 1.99,
+   "regularPrice": null,
+   "deposit": null,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-26",
+   "priceType": "regular",
+   "scope": "public_listing",
+   "image": "https://s7g10.scene7.com/is/image/aldinord/1031875_52_2025_kiwi_rot_on_251126_111212?wid=400&hei=400&fit=constrain",
+   "url": "https://www.aldi-nord.de/angebote.html",
+   "photoKey": "banana",
    "group": "produce"
   },
   {
@@ -1901,6 +1986,40 @@
    "scope": "public_listing",
    "image": "https://cdn.penny.de/dam/jcr:5aff1af7-4bc2-4533-b671-65e9c7b77057/40043520.png?impolicy=penny&imwidth=400",
    "url": "https://www.penny.de/angebote/naturgut/naturgut-bio-apfelrotkohl",
+   "photoKey": "banana",
+   "group": "produce"
+  },
+  {
+   "market": "aldi",
+   "chain": "ALDI Nord",
+   "title": "Speisekartoffeln XXL",
+   "unit": "5-kg-Netz · 1 kg = 0,67 €",
+   "price": 3.33,
+   "regularPrice": null,
+   "deposit": null,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-26",
+   "priceType": "regular",
+   "scope": "public_listing",
+   "image": "https://s7g10.scene7.com/is/image/aldinord/6104_18_2026_speisekartoffeln_on_251126_115620?wid=400&hei=400&fit=constrain",
+   "url": "https://www.aldi-nord.de/angebote.html",
+   "photoKey": "potatoes",
+   "group": "produce"
+  },
+  {
+   "market": "aldi",
+   "chain": "ALDI Nord",
+   "title": "Kulturheidelbeeren",
+   "unit": "300-g-Schale · 1 kg = 13,3 €",
+   "price": 3.99,
+   "regularPrice": null,
+   "deposit": null,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-26",
+   "priceType": "regular",
+   "scope": "public_listing",
+   "image": "https://s7g10.scene7.com/is/image/aldinord/6208_6331_6184_0387_28_2025_heidelbeeren_01_on_170626_165807?wid=400&hei=400&fit=constrain",
+   "url": "https://www.aldi-nord.de/angebote.html",
    "photoKey": "banana",
    "group": "produce"
   }
