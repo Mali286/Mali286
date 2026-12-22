@@ -3,7 +3,7 @@
  "mode": "weekly_auto",
  "automatic": true,
  "provider": "ALDI Nord · PENNY – öffentliche Angebotsseiten (wöchentlich automatisch); Lidl – Prospekt-Link",
- "checkedAt": "2026-12-21T11:58:49.522Z",
+ "checkedAt": "2026-12-22T11:46:10.430Z",
  "week": {
   "from": "2026-12-21",
   "to": "2026-12-26"
@@ -39,14 +39,14 @@
    "validFrom": "2026-12-21",
    "validTo": "2026-12-26",
    "url": "https://www.lidl.de/l/prospekte/aktionsprospekt-21-12-2026-26-12-2026-f8a97e/ar/0",
-   "thumbnail": "https://imgproxy.leaflets.schwarz/aVqayrm_lmjx9OOQZrXMUerBeCWlylMX3K46XzLn4Jg/rs:fit:400:400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMDFfOTg4MTEzZDZmNTFmM2E5Mzg2MGNhYjZlMzAyYmNkOTcucG5n.jpg",
+   "thumbnail": "https://imgproxy.leaflets.schwarz/6_r_lrYub10LxUbrVOOhpS_P6C1kimBSSs9i5LagYcA/rs:fit:400:400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMDFfNzljODdjZDBkN2Q3Y2FjMGU2OGQ1MzNmNTQyYjEyNWIucG5n.jpg",
    "summary": [
-    "Lidl-Prospekt-Titelseite mit Weihnachtsangeboten, darunter Dallmayr Kaffee, Pepsi, Milka-Schokolade und ein exklusives Kobe-Steak",
-    "Werbeseite für frisches Obst und Gemüse bei Lidl, ausgezeichnet als Rekord-Sieger im Fruchthandel",
-    "Saisonaler Wochen-Highlight-Flyer mit Angeboten für Datteln, Zitronen, Feldsalat und dekorative Orchideen",
-    "Übersicht über das Lidl-Frische-Versprechen mit einer Auswahl an Trauben, Ananas, Melonen und Gurken",
-    "Tiernahrungs-Angebote für Katzen und Hunde mit Snacks, Kroketten und Pasteten der Marke Max's World",
-    "Schlafzimmer-Angebote mit reduzierten Dunlopillo Kopfkissen, Ganzjahres-Bettdecken und Daunendecken"
+    "Werbeprospekt von Lidl mit Weihnachtsangeboten und Rabatten auf Dallmayr Kaffee, Pepsi, Milka-Schokolade und frisches Kobe-Steak",
+    "Werbeplakat von Lidl, das die Auszeichnung als „Frische Rekord-Sieger“ für Obst und Gemüse feiert, mit Angeboten für Tomaten, Nektarinen und Himbeeren",
+    "Lidl-Angebote für frisches Obst wie Datteln, Zitronen und Litschis sowie Zimmerpflanzen wie Orchideen und Weihnachtssträuße",
+    "Lidl-Werbeseite zur täglichen Frische und Vielfalt von Obst und Gemüse, mit Rabatten auf Trauben, Ananas, Melonen und Gurken",
+    "Lidl-Angebote für Katzenfutter und Snacks der Marke „Max's World“ mit verschiedenen Pasteten und Kroketten",
+    "Lidl-Angebote für Bettwaren von Dunlopillo und Fjödur, darunter Kopfkissen und Ganzjahres-Bettdecken mit hohen Rabatten"
    ]
   }
  ],
@@ -1508,7 +1508,7 @@
    "validTo": "2026-12-26",
    "priceType": "regular",
    "scope": "public_listing",
-   "image": "https://s7g10.scene7.com/is/image/aldinord/1007534_33_2026_knusperkracher_200g_1_on_010926_122854?wid=400&hei=400&fit=constrain",
+   "image": "https://prd.an-pcm.com/dam/products/11_snacking/11-87_nuts-dried-fruits/11-87-01_nuts/de/10075340000/0/1007534_33_2026_knusperkracher_200g_1_on_010926_122854.png?wid=400&hei=400&fit=constrain",
    "url": "https://www.aldi-nord.de/angebote.html",
    "photoKey": "paprika",
    "group": "produce"
