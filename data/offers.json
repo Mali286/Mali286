@@ -3,7 +3,7 @@
  "mode": "weekly_auto",
  "automatic": true,
  "provider": "ALDI Nord · PENNY – öffentliche Angebotsseiten (wöchentlich automatisch); Lidl – Prospekt-Link",
- "checkedAt": "2026-12-22T11:46:10.430Z",
+ "checkedAt": "2026-12-23T11:37:34.961Z",
  "week": {
   "from": "2026-12-21",
   "to": "2026-12-26"
@@ -12,7 +12,7 @@
   {
    "market": "aldi",
    "ok": true,
-   "count": 70
+   "count": 71
   },
   {
    "market": "penny",
@@ -1482,6 +1482,23 @@
   {
    "market": "aldi",
    "chain": "ALDI Nord",
+   "title": "Eisbergsalat",
+   "unit": "Stück",
+   "price": 0.79,
+   "regularPrice": null,
+   "deposit": null,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-26",
+   "priceType": "regular",
+   "scope": "public_listing",
+   "image": "https://s7g10.scene7.com/is/image/aldinord/6276_24_2026_eisbergsalat_02_on_240626_145206_080926_151959?wid=400&hei=400&fit=constrain",
+   "url": "https://www.aldi-nord.de/angebote.html",
+   "photoKey": "broccoli",
+   "group": "produce"
+  },
+  {
+   "market": "aldi",
+   "chain": "ALDI Nord",
    "title": "Rosenkohl",
    "unit": "750-g-Netz · 1 kg = 1,17 €",
    "price": 0.88,
@@ -1769,6 +1786,23 @@
    "group": "produce"
   },
   {
+   "market": "aldi",
+   "chain": "ALDI Nord",
+   "title": "Kiwis rot",
+   "unit": "3er-Schale",
+   "price": 1.49,
+   "regularPrice": null,
+   "deposit": null,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-26",
+   "priceType": "regular",
+   "scope": "public_listing",
+   "image": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-07_exotic-fruits/de/10318750000/0/1031875_52_2025_kiwi_rot_on_251126_111212.png?wid=400&hei=400&fit=constrain",
+   "url": "https://www.aldi-nord.de/angebote.html",
+   "photoKey": "banana",
+   "group": "produce"
+  },
+  {
    "market": "penny",
    "chain": "PENNY",
    "title": "NATURGUT Bio Buttergemüse",
@@ -1817,23 +1851,6 @@
    "image": "https://s7g10.scene7.com/is/image/aldinord/2484_42_2026_kulturchampignons_weiss_on_011226_131914?wid=400&hei=400&fit=constrain",
    "url": "https://www.aldi-nord.de/angebote.html",
    "photoKey": "mushrooms",
-   "group": "produce"
-  },
-  {
-   "market": "aldi",
-   "chain": "ALDI Nord",
-   "title": "Zwiebeln gelb",
-   "unit": "2-kg-Netz · 1 kg = 0,8 €",
-   "price": 1.59,
-   "regularPrice": 1.99,
-   "deposit": null,
-   "validFrom": "2026-12-21",
-   "validTo": "2026-12-26",
-   "priceType": "regular",
-   "scope": "public_listing",
-   "image": "https://s7g10.scene7.com/is/image/aldinord/1017034_sweet_onion_01_on_161226_140729?wid=400&hei=400&fit=constrain",
-   "url": "https://www.aldi-nord.de/angebote.html",
-   "photoKey": "onion",
    "group": "produce"
   },
   {
@@ -1890,23 +1907,6 @@
   {
    "market": "aldi",
    "chain": "ALDI Nord",
-   "title": "Kiwis rot",
-   "unit": "3er-Schale",
-   "price": 1.99,
-   "regularPrice": null,
-   "deposit": null,
-   "validFrom": "2026-12-21",
-   "validTo": "2026-12-26",
-   "priceType": "regular",
-   "scope": "public_listing",
-   "image": "https://s7g10.scene7.com/is/image/aldinord/1031875_52_2025_kiwi_rot_on_251126_111212?wid=400&hei=400&fit=constrain",
-   "url": "https://www.aldi-nord.de/angebote.html",
-   "photoKey": "banana",
-   "group": "produce"
-  },
-  {
-   "market": "aldi",
-   "chain": "ALDI Nord",
    "title": "Orangen",
    "unit": "2-kg-Netz · 1 kg = 1 €",
    "price": 1.99,
@@ -1917,6 +1917,23 @@
    "priceType": "regular",
    "scope": "public_listing",
    "image": "https://s7g10.scene7.com/is/image/aldinord/6145_25_2026_orangen_on_041126_142854?wid=400&hei=400&fit=constrain",
+   "url": "https://www.aldi-nord.de/angebote.html",
+   "photoKey": "banana",
+   "group": "produce"
+  },
+  {
+   "market": "aldi",
+   "chain": "ALDI Nord",
+   "title": "Tafeltrauben dunkel",
+   "unit": "500-g-Schale · 1 kg = 3,98 €",
+   "price": 1.99,
+   "regularPrice": 2.49,
+   "deposit": null,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-26",
+   "priceType": "regular",
+   "scope": "public_listing",
+   "image": "https://s7g10.scene7.com/is/image/aldinord/4108_03_2026_traubendunkelkernlos_03_tz_on_200826_151533?wid=400&hei=400&fit=constrain",
    "url": "https://www.aldi-nord.de/angebote.html",
    "photoKey": "banana",
    "group": "produce"
