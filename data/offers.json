@@ -3,7 +3,7 @@
  "mode": "weekly_auto",
  "automatic": true,
  "provider": "ALDI Nord · PENNY – öffentliche Angebotsseiten (wöchentlich automatisch); Lidl – Prospekt-Link",
- "checkedAt": "2026-12-23T11:37:34.961Z",
+ "checkedAt": "2026-12-24T11:40:07.722Z",
  "week": {
   "from": "2026-12-21",
   "to": "2026-12-26"
@@ -12,7 +12,7 @@
   {
    "market": "aldi",
    "ok": true,
-   "count": 71
+   "count": 70
   },
   {
    "market": "penny",
@@ -39,14 +39,14 @@
    "validFrom": "2026-12-21",
    "validTo": "2026-12-26",
    "url": "https://www.lidl.de/l/prospekte/aktionsprospekt-21-12-2026-26-12-2026-f8a97e/ar/0",
-   "thumbnail": "https://imgproxy.leaflets.schwarz/6_r_lrYub10LxUbrVOOhpS_P6C1kimBSSs9i5LagYcA/rs:fit:400:400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMDFfNzljODdjZDBkN2Q3Y2FjMGU2OGQ1MzNmNTQyYjEyNWIucG5n.jpg",
+   "thumbnail": "https://imgproxy.leaflets.schwarz/t_riS3nD6MyJRWBzzFdyWr3l2jEPd6eKZ7PRv4DKplg/rs:fit:400:400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMDFfZTUzMDgyMWFjOWQ3NWU3ZTk0M2ZmYjNmMDE4MjA2NzAucG5n.jpg",
    "summary": [
-    "Werbeprospekt von Lidl mit Weihnachtsangeboten und Rabatten auf Dallmayr Kaffee, Pepsi, Milka-Schokolade und frisches Kobe-Steak",
-    "Werbeplakat von Lidl, das die Auszeichnung als „Frische Rekord-Sieger“ für Obst und Gemüse feiert, mit Angeboten für Tomaten, Nektarinen und Himbeeren",
-    "Lidl-Angebote für frisches Obst wie Datteln, Zitronen und Litschis sowie Zimmerpflanzen wie Orchideen und Weihnachtssträuße",
-    "Lidl-Werbeseite zur täglichen Frische und Vielfalt von Obst und Gemüse, mit Rabatten auf Trauben, Ananas, Melonen und Gurken",
-    "Lidl-Angebote für Katzenfutter und Snacks der Marke „Max's World“ mit verschiedenen Pasteten und Kroketten",
-    "Lidl-Angebote für Bettwaren von Dunlopillo und Fjödur, darunter Kopfkissen und Ganzjahres-Bettdecken mit hohen Rabatten"
+    "Werbeprospekt von Lidl mit Weihnachtsangeboten und Rabatten auf Dallmayr Kaffee, Pepsi, Milka Schokolade, Leerdammer Käse und frisches Kobe-Steak",
+    "Lidl-Werbeseite für frisches Obst und Gemüse mit Auszeichnungen als Rekord-Sieger und Angeboten für Dattelcherrytomaten, Nektarinen und Himbeeren",
+    "Saisonaler Prospekt mit Angeboten für Medjoul-Datteln, Zitronen, Litschis, Orchideen, Weihnachtssträuße und rote Honig-Pomelos",
+    "Werbeseite für tägliche Frische und Vielfalt bei Obst und Gemüse, darunter kernlose Trauben, Ananas, Galiamelonen, Romatomaten, Walnüsse und Bauerngurken",
+    "Prospektseite für Tiernahrung von Lidl Plus mit Rabatten auf Katzenfutter, Snacks, Kroketten, Pasteten und Katzenstreu",
+    "Lidl-Onlineshop-Angebote für Bettwaren wie Premium-Kopfkissen, Ganzjahres- und Winterbettdecken von Dunlopillo, John Cotton und Fjödur"
    ]
   }
  ],
@@ -1237,23 +1237,6 @@
    "priceType": "regular",
    "scope": "public_listing",
    "image": "https://s7g10.scene7.com/is/image/aldinord/5499_52_2026_lammruecken_mar_xxl_neu_on?wid=400&hei=400&fit=constrain",
-   "url": "https://www.aldi-nord.de/angebote.html",
-   "photoKey": "beef",
-   "group": "meat"
-  },
-  {
-   "market": "aldi",
-   "chain": "ALDI Nord",
-   "title": "UP2FASHION Lederpantoletten",
-   "unit": "Paar",
-   "price": 14.99,
-   "regularPrice": null,
-   "deposit": null,
-   "validFrom": "2026-12-21",
-   "validTo": "2026-12-26",
-   "priceType": "regular",
-   "scope": "public_listing",
-   "image": "https://s7g10.scene7.com/is/image/aldinord/5861_52_2026_m_slipper_leather_style_2_black_on_comp?wid=400&hei=400&fit=constrain",
    "url": "https://www.aldi-nord.de/angebote.html",
    "photoKey": "beef",
    "group": "meat"
