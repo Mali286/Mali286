@@ -3,10 +3,10 @@
  "mode": "weekly_auto",
  "automatic": true,
  "provider": "ALDI Nord · PENNY – öffentliche Angebotsseiten (wöchentlich automatisch); Lidl – Prospekt-Link",
- "checkedAt": "2026-12-27T11:14:43.477Z",
+ "checkedAt": "2026-12-28T13:19:39.058Z",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-26"
+  "from": "2026-12-28",
+  "to": "2027-01-02"
  },
  "sources": [
   {
@@ -1270,7 +1270,7 @@
    "validTo": "2027-01-02",
    "priceType": "regular",
    "scope": "public_listing",
-   "image": "https://prd.an-pcm.com/dam/unresolved/de/1018281_27_2026_mandarinen_bio_on_211226_174529.png?wid=400&hei=400&fit=constrain",
+   "image": "https://prd.an-pcm.com/dam/unresolved/de/1018281_27_2026_mandarinen_bio_211226_174529_281226_074209.png?wid=400&hei=400&fit=constrain",
    "url": "https://www.aldi-nord.de/angebote.html",
    "photoKey": "banana",
    "group": "produce"
