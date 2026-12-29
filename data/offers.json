@@ -3,7 +3,7 @@
  "mode": "weekly_auto",
  "automatic": true,
  "provider": "ALDI Nord · PENNY – öffentliche Angebotsseiten (wöchentlich automatisch); Lidl – Prospekt-Link",
- "checkedAt": "2026-12-28T13:19:39.058Z",
+ "checkedAt": "2026-12-29T12:44:32.685Z",
  "week": {
   "from": "2026-12-28",
   "to": "2027-01-02"
@@ -39,14 +39,14 @@
    "validFrom": "2026-12-28",
    "validTo": "2027-01-02",
    "url": "https://www.lidl.de/l/prospekte/aktionsprospekt-28-12-2026-02-01-2027-831cf5/ar/0",
-   "thumbnail": "https://imgproxy.leaflets.schwarz/oNQlnQfssUkXJZZq0Eyb-26XjlDtMMChbKU5rPCA_UM/rs:fit:400:400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjk5NjUtZDgxYy03ZTdiLThmZTMtNTc3MDZkMmJiZmYwL3BhZ2UtMDFfNGIxNDJiMGM4N2U2N2Y2MzkwMjMzNzY1MTM0NTQ4YTgucG5n.jpg",
+   "thumbnail": "https://imgproxy.leaflets.schwarz/KB_jJHsmdQupXcPEjN80AQZuebotcgFNukmLuq2GPFI/rs:fit:400:400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjk5NjUtZDgxYy03ZTdiLThmZTMtNTc3MDZkMmJiZmYwL3BhZ2UtMDFfY2Q1MTM4NTdkODI1OTUxNmFlMDQxNzMxM2M4NzMzNWEucG5n.jpg",
    "summary": [
-    "Lidl-Prospekt-Titelseite mit Angeboten für Red Bull, Three Sixty Vodka, Vileda-Reinigungsset und Esmara-Hausanzug ab Silvester 2027",
-    "Werbeseite für frisches Gemüse mit Angeboten für Schalotten und Bauerngurken, ausgezeichnet mit dem Retail Award",
-    "Frische-Angebote für Romana-Salat, Honigmelonen, grüne Paprika und Silvester-Blumensträuße mit Glücksklee",
-    "Werbeseite für tägliche Frische und Vielfalt bei Obst und Gemüse mit Angeboten für kernlose Trauben, Ananas und Zucchini",
-    "Buchvorstellung des Kinderbuchs \"Shappulus\" von Mark Keller und seinem Sohn Aaron, exklusiv erhältlich bei Lidl",
-    "Angebote für erholsamen Schlaf mit einer Daunendecke von Fjödur und einer 7-Zonen-Taschenfederkernmatratze von Hn8"
+    "[Lidl-Prospekt Titelseite mit Angeboten für Red Bull, Vodka, Sekt, Eis und Haushaltsartikel zur Silvester-Woche.]",
+    "[Werbung für frisches Gemüse wie Schalotten, Gurken und Kartoffeln mit Auszeichnung als Frische-Sieger.]",
+    "[Angebote für frische Kräuter, Salate, Melonen sowie festliche Silvester-Blumensträuße und Glücksklee.]",
+    "[Übersicht über frisches Obst und Gemüse wie Trauben, Ananas, Zucchini und Litschis mit Fokus auf Qualitätskontrollen.]",
+    "[Ankündigung eines exklusiven Kinderbuch-Projekts von Mark Keller bei Lidl.]",
+    "[Angebote für Bettwaren im Onlineshop, darunter eine Daunendecke, ein 3-Kammer-Kopfkissen und eine Taschenfederkern-Matratze.]"
    ]
   }
  ],
