@@ -3,7 +3,7 @@
  "mode": "weekly_auto",
  "automatic": true,
  "provider": "ALDI Nord · PENNY – öffentliche Angebotsseiten (wöchentlich automatisch); Lidl – Prospekt-Link",
- "checkedAt": "2026-12-29T12:44:32.685Z",
+ "checkedAt": "2026-12-30T11:58:37.685Z",
  "week": {
   "from": "2026-12-28",
   "to": "2027-01-02"
@@ -12,7 +12,7 @@
   {
    "market": "aldi",
    "ok": true,
-   "count": 54
+   "count": 52
   },
   {
    "market": "penny",
@@ -304,23 +304,6 @@
    "image": "https://prd.an-pcm.com/dam/unresolved/de/4704_53_2026_kerrygold_original_250g_2_on.png?wid=400&hei=400&fit=constrain",
    "url": "https://www.aldi-nord.de/angebote.html",
    "photoKey": "milk",
-   "group": "dairy"
-  },
-  {
-   "market": "aldi",
-   "chain": "ALDI Nord",
-   "title": "Milkana",
-   "unit": "100-g-Packung · 1 kg = 16,9 €",
-   "price": 1.69,
-   "regularPrice": 2.69,
-   "deposit": null,
-   "validFrom": "2026-12-30",
-   "validTo": "2027-01-06",
-   "priceType": "regular",
-   "scope": "public_listing",
-   "image": "https://prd.an-pcm.com/dam/unresolved/de/1036686_53_2026_milkanatollerolle100g_01_on.png?wid=400&hei=400&fit=constrain",
-   "url": "https://www.aldi-nord.de/angebote.html",
-   "photoKey": "cottage",
    "group": "dairy"
   },
   {
@@ -662,23 +645,6 @@
    "url": "https://www.penny.de/angebote/weitere-angebote/koelln-haferflocken",
    "photoKey": "oats",
    "group": "grains"
-  },
-  {
-   "market": "aldi",
-   "chain": "ALDI Nord",
-   "title": "GÜLDENHOF Geflügel-Mortadella XXL",
-   "unit": "240-g-Packung · 1 kg = 5,38 €",
-   "price": 1.29,
-   "regularPrice": null,
-   "deposit": null,
-   "validFrom": "2026-12-28",
-   "validTo": "2027-01-02",
-   "priceType": "regular",
-   "scope": "public_listing",
-   "image": "https://prd.an-pcm.com/dam/unresolved/de/1027576_53_2026_2025_gefluegel_mortadella_xxl_on.png?wid=400&hei=400&fit=constrain",
-   "url": "https://www.aldi-nord.de/angebote.html",
-   "photoKey": "chicken",
-   "group": "meat"
   },
   {
    "market": "penny",
