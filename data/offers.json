@@ -3,7 +3,7 @@
  "mode": "weekly_auto",
  "automatic": true,
  "provider": "ALDI Nord · PENNY – öffentliche Angebotsseiten (wöchentlich automatisch); Lidl – Prospekt-Link",
- "checkedAt": "2027-01-01T12:55:36.144Z",
+ "checkedAt": "2027-01-02T11:35:44.083Z",
  "week": {
   "from": "2026-12-28",
   "to": "2027-01-02"
@@ -12,7 +12,7 @@
   {
    "market": "aldi",
    "ok": true,
-   "count": 51
+   "count": 50
   },
   {
    "market": "penny",
@@ -38,15 +38,15 @@
    "title": "Aktionsprospekt",
    "validFrom": "2026-12-28",
    "validTo": "2027-01-02",
-   "url": "https://www.lidl.de/l/prospekte/aktionsprospekt-28-12-2026-02-01-2027-831cf5/ar/0",
-   "thumbnail": "https://imgproxy.leaflets.schwarz/KB_jJHsmdQupXcPEjN80AQZuebotcgFNukmLuq2GPFI/rs:fit:400:400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjk5NjUtZDgxYy03ZTdiLThmZTMtNTc3MDZkMmJiZmYwL3BhZ2UtMDFfY2Q1MTM4NTdkODI1OTUxNmFlMDQxNzMxM2M4NzMzNWEucG5n.jpg",
+   "url": "https://www.lidl.de/l/prospekte/aktionsprospekt-28-12-2026-02-01-2027-d436b1/ar/0",
+   "thumbnail": "https://imgproxy.leaflets.schwarz/F5UeKhIy_0gvGrw4hy_SuBu_-12QAtoJkkF2Ly7tEDQ/rs:fit:400:400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmM3OTQtZTViOC03ZTNhLTkxOTItYjIxZjA4YTU2Y2QwL3BhZ2UtMDFfZjIzYzg3OThlNDhlYTc4NmRmMWI2OTQ0ZDcwYTExNjUucG5n.jpg",
    "summary": [
-    "[Lidl-Prospekt Titelseite mit Angeboten für Red Bull, Vodka, Sekt, Eis und Haushaltsartikel zur Silvester-Woche.]",
-    "[Werbung für frisches Gemüse wie Schalotten, Gurken und Kartoffeln mit Auszeichnung als Frische-Sieger.]",
-    "[Angebote für frische Kräuter, Salate, Melonen sowie festliche Silvester-Blumensträuße und Glücksklee.]",
-    "[Übersicht über frisches Obst und Gemüse wie Trauben, Ananas, Zucchini und Litschis mit Fokus auf Qualitätskontrollen.]",
-    "[Ankündigung eines exklusiven Kinderbuch-Projekts von Mark Keller bei Lidl.]",
-    "[Angebote für Bettwaren im Onlineshop, darunter eine Daunendecke, ein 3-Kammer-Kopfkissen und eine Taschenfederkern-Matratze.]"
+    "Lidl Plus Prospekt-Titelseite mit Angeboten für Red Bull, Three Sixty Vodka, Vileda H2Pro-One-Set, Esmara Nicki-Hausanzug, Mumm Sekt und Häagen-Dazs Eis",
+    "Werbeseite für Sondey Bio Vitalgebäck und Vemondo vegane Gyros-Alternative mit Auszeichnung „Händler des Jahres“",
+    "Übersicht von Lidl-Produkten wie Sondey Bio Vitalgebäck, Crownfield Riegeln und Metzgerfrisch Geflügel-Filetroulade mit Hinweis auf die Auszeichnung „Händler des Jahres“",
+    "Frische-Angebote für Schalotten und Bauerngurken mit Erwähnung des Fruchthandel Magazin Retail Awards",
+    "Frische Limetten, Romana Salat, Honigmelone sowie Silvester-Pflanzenarrangements und Glücksklee im Angebot",
+    "Frisches Obst und Gemüse im Angebot, darunter kernlose Trauben, Zucchini, Zwiebeln, Litschis und Kiwis"
    ]
   }
  ],
@@ -370,23 +370,6 @@
    "priceType": "regular",
    "scope": "public_listing",
    "image": "https://s7g10.scene7.com/is/image/aldinord/1022482_53_2026_suppenfleisch_xxl_qs_800_g_1_on?wid=400&hei=400&fit=constrain",
-   "url": "https://www.aldi-nord.de/angebote.html",
-   "photoKey": "beef",
-   "group": "meat"
-  },
-  {
-   "market": "aldi",
-   "chain": "ALDI Nord",
-   "title": "MEINE METZGEREI Raclette-Platte vom Rind",
-   "unit": "400-g-Packung · 1 kg = 16,98 €",
-   "price": 6.79,
-   "regularPrice": null,
-   "deposit": null,
-   "validFrom": "2026-12-28",
-   "validTo": "2027-01-02",
-   "priceType": "regular",
-   "scope": "public_listing",
-   "image": "https://prd.an-pcm.com/dam/unresolved/de/1034904_53_2026_rindraclette_ps_on_1.png?wid=400&hei=400&fit=constrain",
    "url": "https://www.aldi-nord.de/angebote.html",
    "photoKey": "beef",
    "group": "meat"
